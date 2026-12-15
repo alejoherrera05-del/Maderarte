@@ -4,12 +4,12 @@
     "categoria": "salas",
     "nombre": "Sala Brunatty (Reclinable) “L”",
     "imagenes": [
+      "/img/p_1780697281550_klcv1.jpg",
       "/img/p_1780697283455_ndowk.jpg",
       "/img/p_1780697284687_oaiwz.jpg",
       "/img/p_1780697286320_20tvj.jpg",
       "/img/p_1780697287581_nys9o.jpg",
-      "/img/p_1780697288880_1f0db.jpg",
-      "/img/p_1780697281550_klcv1.jpg"
+      "/img/p_1780697288880_1f0db.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -26,7 +26,7 @@
       "mascotas",
       "antifluido"
     ],
-    "descripcion": "Dos de sus cinco módulos se reclinan con un botón. Esta sala en L tiene carga USB, dos portavasos y cava. Incluye mesa de centro y cojines.",
+    "descripcion": "Sistema eléctrico reclinable en (2) sillas con puerto de carga usb. (2) portavasos con cava interna. (5) modulares independientes + mesa de centro y cojines decorativos",
     "acabados": []
   },
   {
@@ -34,13 +34,13 @@
     "categoria": "salas",
     "nombre": "Sala Canoa",
     "imagenes": [
+      "/img/p_1780678901312_bdd9p.jpg",
       "/img/p_1780678903244_4jkx9.jpg",
       "/img/p_1780678904468_05ltu.jpg",
       "/img/p_1780678905587_3hxma.jpg",
       "/img/p_1780678908359_a3hpb.jpg",
       "/img/p_1780678909796_tk8qr.jpg",
-      "/img/p_1780678911126_jioeo.jpg",
-      "/img/p_1780678901312_bdd9p.jpg"
+      "/img/p_1780678911126_jioeo.jpg"
     ],
     "thumbPosX": "53",
     "thumbPosY": "50",
@@ -57,7 +57,7 @@
       "mascotas",
       "antifluido"
     ],
-    "descripcion": "Una línea de madera asoma bajo el asiento de bordes redondeados. Incluye un módulo de tres puestos, otro de dos, mesa de centro y cojines.",
+    "descripcion": "Compuesta por (1) modular de 3 puestos (1) modular de 2 puestos + mesa de centro y cojines decorativos",
     "acabados": [
       "#d8b08c",
       "#8a5a2b",
@@ -69,12 +69,12 @@
     "categoria": "salas",
     "nombre": "Sala Chanel",
     "imagenes": [
+      "/img/p_1780771173525_7d45v.jpg",
       "/img/p_1780771176698_nz0jr.jpg",
       "/img/p_1780771177929_dxxf0.jpg",
       "/img/p_1780771179123_2907v.jpg",
       "/img/p_1780771180443_vd25n.jpg",
-      "/img/p_1780771181570_rxl75.jpg",
-      "/img/p_1780771173525_7d45v.jpg"
+      "/img/p_1780771181570_rxl75.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -92,7 +92,7 @@
       "antifluido",
       "mascotas"
     ],
-    "descripcion": "El enchape de flormorado enmarca el tapizado en rombos de los costados. Dos sofás, de tres y dos puestos, una silla auxiliar y una mesa de centro.",
+    "descripcion": "Compuesta por: (1) sofá de 3 puestos (1) sofá de 2 puestos, mesa de centro + silla auxiliar. Un lujoso enchape en madera flormorado alrededor de su estructura.",
     "acabados": []
   },
   {
@@ -100,12 +100,12 @@
     "categoria": "salas",
     "nombre": "Sala Diamante  (Reclinable)",
     "imagenes": [
+      "/img/p_1780678305099_upuoa.jpg",
       "/img/p_1780678307176_r71ne.jpg",
       "/img/p_1780678308400_4gasf.jpg",
       "/img/p_1780678309426_xc85u.jpg",
       "/img/p_1780678310655_foe1x.jpg",
-      "/img/p_1780678311728_sr9qr.jpg",
-      "/img/p_1780678305099_upuoa.jpg"
+      "/img/p_1780678311728_sr9qr.jpg"
     ],
     "ajuste": "cover",
     "ancho": "",
@@ -120,7 +120,7 @@
       "mascotas",
       "antifluido"
     ],
-    "descripcion": "Cinco módulos independientes, dos de ellos con reclinación eléctrica. Entre los asientos hay dos portavasos. Incluye mesa de centro y cojines.",
+    "descripcion": "Sala confortable con (2) módulos eléctrico reclinable. (5) módulos independientes (2) portavasos + mesa de centro y cojines decorativos",
     "acabados": []
   },
   {
@@ -128,11 +128,11 @@
     "categoria": "salas",
     "nombre": "Sala Ditroit",
     "imagenes": [
+      "/img/p_1780696059692_zpkvs.jpg",
       "/img/p_1780696061512_t8no1.jpg",
       "/img/p_1780696062605_zno0x.jpg",
       "/img/p_1780696063861_egynj.jpg",
-      "/img/p_1780696065295_64izx.jpg",
-      "/img/p_1780696059692_zpkvs.jpg"
+      "/img/p_1780696065295_64izx.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -149,7 +149,7 @@
       "mascotas",
       "antifluido"
     ],
-    "descripcion": "Brazos anchos y respaldos rellenos de algodón siliconado. Ditroit reúne dos sofás, de tres y dos puestos, con mesa de centro y cojines.",
+    "descripcion": "Nuestro producto más confortable, diseño compuesto por (1) sofá de 3 puestos (1) sofa de 2 puestos + mesa de centro y cojines decorativos",
     "acabados": []
   },
   {
@@ -157,13 +157,13 @@
     "categoria": "salas",
     "nombre": "Sala Italiana",
     "imagenes": [
+      "/img/p_1780700532109_nv2n5.jpg",
       "/img/p_1780700534189_s2p1h.jpg",
       "/img/p_1780700535987_9e2ve.jpg",
       "/img/p_1780700537420_vqkai.jpg",
       "/img/p_1780700538961_r1skb.jpg",
       "/img/p_1780700540492_c841e.jpg",
-      "/img/p_1780700541824_3q5zh.jpg",
-      "/img/p_1780700532109_nv2n5.jpg"
+      "/img/p_1780700541824_3q5zh.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -182,7 +182,7 @@
       "mascotas",
       "antifluido"
     ],
-    "descripcion": "Una mecedora acompaña a un sofá de tres puestos y otro de dos. El enchape de flormorado sigue la curva de los brazos. Incluye mesa de centro y cojines.",
+    "descripcion": "Compuesta por (1) sofá de 3 puestos (1) sofá de 2 puestos (1) mesa de centro (1) silla auxiliar Mesedora + cojines decorativos. Brazos enchapados en Flomorado",
     "acabados": []
   },
   {
@@ -190,11 +190,11 @@
     "categoria": "salas",
     "nombre": "Sala luxury",
     "imagenes": [
+      "/img/p_1780675331587_vmkwh.jpg",
       "/img/p_1780675333511_xb3a1.jpg",
       "/img/p_1780675335964_42q21.jpg",
       "/img/p_1780675337289_gleqc.jpg",
-      "/img/p_1780675338930_hy323.jpg",
-      "/img/p_1780675331587_vmkwh.jpg"
+      "/img/p_1780675338930_hy323.jpg"
     ],
     "ajuste": "cover",
     "ancho": "",
@@ -209,7 +209,7 @@
       "mascotas",
       "antifluido"
     ],
-    "descripcion": "Un ribete dorado recorre el borde de los brazos. La sala incluye una silla giratoria, dos sofás de tres y dos puestos y una mesa de centro.",
+    "descripcion": "Compuesta por (1) sofá de 3 puestos (1) sofá de 2 puestos, mesa de centro y silla auxiliar giratoria.",
     "acabados": []
   },
   {
@@ -217,10 +217,10 @@
     "categoria": "salas",
     "nombre": "Sala multifuncional",
     "imagenes": [
+      "/img/p_1780676468333_19sno.jpg",
       "/img/p_1780676470543_fxjlz.jpg",
       "/img/p_1780676472898_o00wo.jpg",
-      "/img/p_1780676475802_t9bmi.jpg",
-      "/img/p_1780676468333_19sno.jpg"
+      "/img/p_1780676475802_t9bmi.jpg"
     ],
     "ajuste": "cover",
     "ancho": "",
@@ -235,7 +235,7 @@
       "mascotas",
       "antifluido"
     ],
-    "descripcion": "Los dos módulos son independientes y tienen brazos abatibles. Esta sala se convierte en cama. El puf se abre como un baúl para guardar las cobijas.",
+    "descripcion": "Multifuncional tipo sofá cama. (2) modulares independientes con brazos abatibles + puff baúl.",
     "acabados": []
   },
   {
@@ -243,11 +243,11 @@
     "categoria": "salas",
     "nombre": "Sala Nube",
     "imagenes": [
+      "/img/p_1780682377564_cv5yf.jpg",
       "/img/p_1780682379622_nsmsv.jpg",
       "/img/p_1780682381775_dtxl7.jpg",
       "/img/p_1780682382729_7uavx.jpg",
-      "/img/p_1780682383715_2czb2.jpg",
-      "/img/p_1780682377564_cv5yf.jpg"
+      "/img/p_1780682383715_2czb2.jpg"
     ],
     "thumbPosX": "58",
     "thumbPosY": "50",
@@ -264,7 +264,7 @@
       "mascotas",
       "antifluido"
     ],
-    "descripcion": "El buclé sigue las curvas del asiento hasta el respaldo. Dos sofás de tres y dos puestos, una silla auxiliar, mesa de centro y cojines.",
+    "descripcion": "Compuesta por (1) sofá de 3 puestos (1) sofá de 2 puestos + mesa de centro, silla auxiliar y cojines decorativos",
     "acabados": [
       "#ffffff",
       "#adadad",
@@ -276,11 +276,11 @@
     "categoria": "salas",
     "nombre": "Sala Oslo",
     "imagenes": [
+      "/img/p_1780677536048_tmalb.jpg",
       "/img/p_1780677537779_lc9ol.jpg",
       "/img/p_1780677539082_8nouu.jpg",
       "/img/p_1780677540377_njh6a.jpg",
-      "/img/p_1780677541635_0fiai.jpg",
-      "/img/p_1780677536048_tmalb.jpg"
+      "/img/p_1780677541635_0fiai.jpg"
     ],
     "ajuste": "cover",
     "ancho": "",
@@ -295,7 +295,7 @@
       "mascotas",
       "antifluido"
     ],
-    "descripcion": "Las patas de madera suben por los costados hasta los brazos del sofá. Incluye dos módulos, de tres y dos puestos, mesa de centro y cojines.",
+    "descripcion": "Compuesta por (1) modular de 3 puestos (1) modular de 2 puestos + mesa de centro y cojines decorativos.",
     "acabados": [
       "#d8b08c",
       "#8a5a2b",
@@ -307,12 +307,12 @@
     "categoria": "salas",
     "nombre": "Sala Prisma “L”",
     "imagenes": [
+      "/img/p_1780676977097_mi9th.jpg",
       "/img/p_1780677020709_3x4n2.jpg",
       "/img/p_1780677022992_u696v.jpg",
       "/img/p_1780677024325_xjtb7.jpg",
       "/img/p_1780677025626_t38lp.jpg",
-      "/img/p_1780677027078_flv0f.jpg",
-      "/img/p_1780676977097_mi9th.jpg"
+      "/img/p_1780677027078_flv0f.jpg"
     ],
     "ajuste": "cover",
     "ancho": "",
@@ -327,7 +327,7 @@
       "mascotas",
       "antifluido"
     ],
-    "descripcion": "Tres módulos independientes forman la L. En los brazos, las costuras se encuentran en diagonal. Incluye mesa de centro y cojines.",
+    "descripcion": "Sala en “L” (3) modulares independientes + cojines decorativos y mesa de centro",
     "acabados": []
   },
   {
@@ -335,11 +335,11 @@
     "categoria": "comedores",
     "nombre": "Comedor Alaska",
     "imagenes": [
+      "/img/p_1781197237996_yh8p2.jpg",
       "/img/p_1781197239810_80vvl.jpg",
       "/img/p_1781197241456_652it.jpg",
       "/img/p_1781197242780_0us7x.jpg",
-      "/img/p_1781197244215_o3wqu.jpg",
-      "/img/p_1781197237996_yh8p2.jpg"
+      "/img/p_1781197244215_o3wqu.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -356,7 +356,7 @@
     "certificados": [
       "mascotas"
     ],
-    "descripcion": "Un marco ancho rodea la veta de la madera. Debajo del tablero, una hilera de rombos en relieve recorre el borde de la mesa.",
+    "descripcion": "",
     "acabados": []
   },
   {
@@ -364,11 +364,11 @@
     "categoria": "comedores",
     "nombre": "Comedor Audi",
     "imagenes": [
+      "/img/p_1781198872693_rz4cl.jpg",
       "/img/p_1781198874569_foyl9.jpg",
       "/img/p_1781198875974_edg8g.jpg",
       "/img/p_1781198877362_upnhk.jpg",
-      "/img/p_1781198879877_bd8iz.jpg",
-      "/img/p_1781198872693_rz4cl.jpg"
+      "/img/p_1781198879877_bd8iz.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -384,7 +384,7 @@
     "certificados": [
       "mascotas"
     ],
-    "descripcion": "Vista de frente, la silla tiene un respaldo alto de microfibra. Al darle la vuelta aparece el calado en espiral.",
+    "descripcion": "",
     "acabados": []
   },
   {
@@ -393,11 +393,11 @@
     "subcategoria": null,
     "nombre": "Comedor Bosel",
     "imagenes": [
+      "/img/p_1791412978891_b2478bc4-d205-4630-a71e-893584d7b7f4.jpg",
       "/img/p_1791412980417_2365c2a3-769d-4a55-b0b6-aa1316937202.jpg",
       "/img/p_1791412981292_266edb66-db44-45ee-a3da-54383b7b5772.jpg",
       "/img/p_1791412982104_229e426b-90e2-4eb9-9994-8054f61d77ae.jpg",
-      "/img/p_1791412982912_beea502c-30d8-4142-917e-581bc68fc700.jpg",
-      "/img/p_1791412978891_b2478bc4-d205-4630-a71e-893584d7b7f4.jpg"
+      "/img/p_1791412982912_beea502c-30d8-4142-917e-581bc68fc700.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -405,7 +405,7 @@
     "ancho": "",
     "alto": "",
     "fondo": "",
-    "descripcion": "En el respaldo de cada silla, las vetas del roble europeo se encuentran en el centro y dibujan una espiga. El asiento va tapizado en microfibra.",
+    "descripcion": "",
     "materialesData": {
       "estructura": "Flormorado",
       "madera": "Enchape roble europeo",
@@ -423,11 +423,11 @@
     "categoria": "comedores",
     "nombre": "Comedor Capry",
     "imagenes": [
+      "/img/p_1781198053377_j7ixv.jpg",
       "/img/p_1781198055217_f3lez.jpg",
       "/img/p_1781198056444_37p8f.jpg",
       "/img/p_1781198057568_r8isb.jpg",
-      "/img/p_1781198058698_4wc54.jpg",
-      "/img/p_1781198053377_j7ixv.jpg"
+      "/img/p_1781198058698_4wc54.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -444,7 +444,7 @@
     "certificados": [
       "mascotas"
     ],
-    "descripcion": "La madera se curva alrededor del respaldo tapizado. La curva se repite en las esquinas del tablero blanco con vetas grises.",
+    "descripcion": "",
     "acabados": []
   },
   {
@@ -452,13 +452,13 @@
     "categoria": "comedores",
     "nombre": "Comedor Herradura",
     "imagenes": [
+      "/img/p_1781200377825_v60um.jpg",
       "/img/p_1781200379734_biyfu.jpg",
       "/img/p_1781200380860_5ecvk.jpg",
       "/img/p_1781200381884_zd9nn.jpg",
       "/img/p_1781200382952_jz1l3.jpg",
       "/img/p_1781200383999_0ut93.jpg",
-      "/img/p_1781200385058_71bcu.jpg",
-      "/img/p_1781200377825_v60um.jpg"
+      "/img/p_1781200385058_71bcu.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -474,7 +474,7 @@
     "certificados": [
       "mascotas"
     ],
-    "descripcion": "Dos cilindros de listones sostienen la mesa. En cada silla, una sola curva de madera une los brazos por detrás del respaldo.",
+    "descripcion": "",
     "acabados": []
   },
   {
@@ -482,11 +482,11 @@
     "categoria": "comedores",
     "nombre": "Comedor Holanda",
     "imagenes": [
+      "/img/p_1781197670500_e1ttc.jpg",
       "/img/p_1781197672452_1403a.jpg",
       "/img/p_1781197673776_fsq60.jpg",
       "/img/p_1781197675006_5s54b.jpg",
-      "/img/p_1781197676337_tgmkl.jpg",
-      "/img/p_1781197670500_e1ttc.jpg"
+      "/img/p_1781197676337_tgmkl.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -503,7 +503,7 @@
     "certificados": [
       "mascotas"
     ],
-    "descripcion": "El efecto marmolizado de la mesa continúa en los respaldos altos de las sillas. También puedes elegir un enchape natural.",
+    "descripcion": "",
     "acabados": [
       "#c4915c",
       "#a9744f",
@@ -519,11 +519,11 @@
     "categoria": "comedores",
     "nombre": "Comedor media luna",
     "imagenes": [
+      "/img/p_1781198422701_j7myi.jpg",
       "/img/p_1781198426450_8t0o0.jpg",
       "/img/p_1781198429111_1w59k.jpg",
       "/img/p_1781198431054_kzq33.jpg",
-      "/img/p_1781198432897_hrvis.jpg",
-      "/img/p_1781198422701_j7myi.jpg"
+      "/img/p_1781198432897_hrvis.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -539,7 +539,7 @@
     "certificados": [
       "mascotas"
     ],
-    "descripcion": "La abertura entre el asiento y el respaldo da nombre a este comedor. Un borde en tono dorado enmarca la madera de la mesa.",
+    "descripcion": "",
     "acabados": []
   },
   {
@@ -547,11 +547,11 @@
     "categoria": "comedores",
     "nombre": "Comedor Milano",
     "imagenes": [
+      "/img/p_1781199219193_9ai8z.jpg",
       "/img/p_1781199221073_0eia3.jpg",
       "/img/p_1781199222501_mq2yp.jpg",
       "/img/p_1781199224138_wt4xi.jpg",
-      "/img/p_1781199225572_ydpvx.jpg",
-      "/img/p_1781199219193_9ai8z.jpg"
+      "/img/p_1781199225572_ydpvx.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -567,7 +567,7 @@
     "certificados": [
       "mascotas"
     ],
-    "descripcion": "El respaldo de cada silla descansa sobre un arco de madera. Puedes elegir la mesa redonda, ovalada o rectangular.",
+    "descripcion": "En presentación tapa redonda, ovalada o rectangular.",
     "acabados": []
   },
   {
@@ -575,11 +575,11 @@
     "categoria": "comedores",
     "nombre": "Comedor Nordico",
     "imagenes": [
+      "/img/p_1781199552619_qs27f.jpg",
       "/img/p_1781199555818_rcito.jpg",
       "/img/p_1781199557789_6ik13.jpg",
       "/img/p_1781199559501_xue9e.jpg",
-      "/img/p_1781199560835_famy7.jpg",
-      "/img/p_1781199552619_qs27f.jpg"
+      "/img/p_1781199560835_famy7.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -595,7 +595,7 @@
     "certificados": [
       "mascotas"
     ],
-    "descripcion": "Los listones de la base y las costuras del respaldo siguen la misma línea vertical. Las esquinas del tablero son redondeadas.",
+    "descripcion": "",
     "acabados": []
   },
   {
@@ -604,13 +604,13 @@
     "subcategoria": null,
     "nombre": "Comedor Oslo",
     "imagenes": [
+      "/img/p_1795044555309_8caec31d-0eda-4bbb-8528-2b922327f126.jpg",
       "/img/p_1795044557324_eab58b63-022a-4914-a9b9-22b13e8dee18.jpg",
       "/img/p_1795044558588_d6ab26ba-7184-476e-b7a1-4f53dfda3299.jpg",
       "/img/p_1795044559918_aa8b58ae-e6d0-4c39-9bac-2e3506a2b583.jpg",
       "/img/p_1795044561149_d068b7d6-69a9-4a8e-b655-d1319033bab1.jpg",
       "/img/p_1795044562275_b60d1f4e-1113-4c71-ae92-b278e057b1dd.jpg",
-      "/img/p_1795044563607_ffb0a459-3112-4ea5-83e9-8a4dd9d626cc.jpg",
-      "/img/p_1795044555309_8caec31d-0eda-4bbb-8528-2b922327f126.jpg"
+      "/img/p_1795044563607_ffb0a459-3112-4ea5-83e9-8a4dd9d626cc.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -618,7 +618,7 @@
     "ancho": "",
     "alto": "",
     "fondo": "",
-    "descripcion": "La mesa se apoya en un pedestal de caras inclinadas. Una moldura de madera recorre los brazos y el respaldo de cada silla.",
+    "descripcion": "",
     "materialesData": {
       "madera": "Flormorado",
       "tela": "Microfibra",
@@ -636,11 +636,11 @@
     "categoria": "comedores",
     "nombre": "Comedor Siena",
     "imagenes": [
+      "/img/p_1781199888980_dyyl6.jpg",
       "/img/p_1781199890934_lc1fn.jpg",
       "/img/p_1781199892366_7odsv.jpg",
       "/img/p_1781199893482_jp7xs.jpg",
-      "/img/p_1781199894829_z3b06.jpg",
-      "/img/p_1781199888980_dyyl6.jpg"
+      "/img/p_1781199894829_z3b06.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -656,7 +656,7 @@
     "certificados": [
       "mascotas"
     ],
-    "descripcion": "Las costuras verticales se abren en rombos en lo alto del respaldo. El tono dorado de las patas se repite en el borde de la mesa.",
+    "descripcion": "",
     "acabados": []
   },
   {
@@ -664,10 +664,10 @@
     "categoria": "alcobas",
     "nombre": "Alcoba Armonía",
     "imagenes": [
+      "/img/p_1781644972998_muuez.jpg",
       "/img/p_1781644975002_i4dxf.jpg",
       "/img/p_1781644976896_ypulp.jpg",
-      "/img/p_1781644978438_fib3x.jpg",
-      "/img/p_1781644972998_muuez.jpg"
+      "/img/p_1781644978438_fib3x.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -680,7 +680,7 @@
       "espuma": "Poliuretano mate"
     },
     "certificados": [],
-    "descripcion": "El cabecero de listones se prolonga a ambos lados de la cama. El conjunto incluye la cama, un colchón súper pillow y dos mesas de noche.",
+    "descripcion": "Cama, colchón súper pillow + (2) mesas de noche",
     "acabados": []
   },
   {
@@ -688,11 +688,11 @@
     "categoria": "alcobas",
     "nombre": "Alcoba Bosel",
     "imagenes": [
+      "/img/p_1781633523909_69rxo.jpg",
       "/img/p_1781633526213_3e1t1.jpg",
       "/img/p_1781633527975_ro2t7.jpg",
       "/img/p_1781633529436_05fwg.jpg",
-      "/img/p_1781633530935_4c0s1.jpg",
-      "/img/p_1781633523909_69rxo.jpg"
+      "/img/p_1781633530935_4c0s1.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -705,7 +705,7 @@
       "pintura": "Poliuretano mate"
     },
     "certificados": [],
-    "descripcion": "Los cajones se abren sin manijas a la vista. Así se aprecia la veta de la madera de un extremo al otro de la mesa de noche.",
+    "descripcion": "",
     "acabados": [
       "#3b2417",
       "#a9744f",
@@ -721,10 +721,10 @@
     "subcategoria": null,
     "nombre": "Alcoba buclé",
     "imagenes": [
+      "/img/p_1783613269339_ey3sz.jpg",
       "/img/p_1783613272895_jgo93.jpg",
       "/img/p_1783613275248_cchnx.jpg",
-      "/img/p_1783613277498_81v0j.jpg",
-      "/img/p_1783613269339_ey3sz.jpg"
+      "/img/p_1783613277498_81v0j.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -739,7 +739,7 @@
     "certificados": [
       "mascotas"
     ],
-    "descripcion": "Dos filas de recuadros tapizados en buclé forman el cabecero. Bajo el cajón de la mesa de noche queda un espacio abierto para libros.",
+    "descripcion": "",
     "acabados": []
   },
   {
@@ -747,11 +747,11 @@
     "categoria": "alcobas",
     "nombre": "Alcoba Esplendor",
     "imagenes": [
+      "/img/p_1781632970095_cmhnb.jpg",
       "/img/p_1781632971949_m5m3o.jpg",
       "/img/p_1781632973398_6btsl.jpg",
       "/img/p_1781632976152_izo6i.jpg",
-      "/img/p_1781632978609_hrfbm.jpg",
-      "/img/p_1781632970095_cmhnb.jpg"
+      "/img/p_1781632978609_hrfbm.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -765,7 +765,7 @@
       "pintura": "Poliuretano"
     },
     "certificados": [],
-    "descripcion": "Dos franjas de enchape natural cruzan el cabecero blanco. Al pie de la cama, un frente de madera oculta un cajón.",
+    "descripcion": "",
     "acabados": []
   },
   {
@@ -773,10 +773,10 @@
     "categoria": "alcobas",
     "nombre": "Alcoba Fantasía",
     "imagenes": [
+      "/img/p_1781643707187_u5fyg.jpg",
       "/img/p_1781643709530_90zux.jpg",
       "/img/p_1781643711048_1sq9a.jpg",
-      "/img/p_1781643712384_4gad4.jpg",
-      "/img/p_1781643707187_u5fyg.jpg"
+      "/img/p_1781643712384_4gad4.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -793,7 +793,7 @@
       "mascotas",
       "antifluido"
     ],
-    "descripcion": "El tapizado en microfibra dibuja una sucesión de triángulos a lo ancho del cabecero y al pie de la cama.",
+    "descripcion": "",
     "acabados": []
   },
   {
@@ -801,11 +801,11 @@
     "categoria": "alcobas",
     "nombre": "Alcoba Lluvia",
     "imagenes": [
+      "/img/p_1781303098692_1okoi.jpg",
       "/img/p_1781303100687_sqicj.jpg",
       "/img/p_1781303101840_jgbdq.jpg",
       "/img/p_1781303102841_uqlop.jpg",
-      "/img/p_1781303103960_6s6w3.jpg",
-      "/img/p_1781303098692_1okoi.jpg"
+      "/img/p_1781303103960_6s6w3.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -818,7 +818,7 @@
       "pintura": "Poliuretano"
     },
     "certificados": [],
-    "descripcion": "Las franjas acolchadas del cabecero terminan a distintas alturas. El marco en tono cobre se repite en las mesas de noche.",
+    "descripcion": "",
     "acabados": []
   },
   {
@@ -826,10 +826,10 @@
     "categoria": "alcobas",
     "nombre": "Alcoba Majestic",
     "imagenes": [
+      "/img/p_1781302828118_m341t.jpg",
       "/img/p_1781302829836_g8nf3.jpg",
       "/img/p_1781302830963_2fnab.jpg",
-      "/img/p_1781302832189_1z7t5.jpg",
-      "/img/p_1781302828118_m341t.jpg"
+      "/img/p_1781302832189_1z7t5.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -845,7 +845,7 @@
     "certificados": [
       "mascotas"
     ],
-    "descripcion": "Un panel con efecto de mármol ocupa el centro del cabecero. A cada lado de la cama, una base curva sostiene el cajón de la mesa de noche.",
+    "descripcion": "",
     "acabados": []
   },
   {
@@ -853,10 +853,10 @@
     "categoria": "alcobas",
     "nombre": "Alcoba Milan",
     "imagenes": [
+      "/img/p_1781719116471_vx8yr.jpg",
       "/img/p_1781719119386_pr260.jpg",
       "/img/p_1781719120809_zy0qu.jpg",
-      "/img/p_1781719123001_rv5ag.jpg",
-      "/img/p_1781719116471_vx8yr.jpg"
+      "/img/p_1781719123001_rv5ag.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -869,7 +869,7 @@
       "pintura": "Poliuretano"
     },
     "certificados": [],
-    "descripcion": "Sobre el tapizado vertical del cabecero corre una franja con efecto de mármol. Dos espejos altos enmarcan la cama.",
+    "descripcion": "",
     "acabados": []
   },
   {
@@ -877,11 +877,11 @@
     "categoria": "alcobas",
     "nombre": "Alcoba Poro abierto",
     "imagenes": [
+      "/img/p_1781303326023_4w60j.jpg",
       "/img/p_1781303327803_6zksv.jpg",
       "/img/p_1781303328929_rck5c.jpg",
       "/img/p_1781303329953_fu4x4.jpg",
-      "/img/p_1781303330979_oje39.jpg",
-      "/img/p_1781303326023_4w60j.jpg"
+      "/img/p_1781303330979_oje39.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -894,7 +894,7 @@
       "madera": "Técnica vintage"
     },
     "certificados": [],
-    "descripcion": "Un marco ancho de madera clara rodea el tapizado en rombos. Al pie de la cama se repite el mismo dibujo.",
+    "descripcion": "",
     "acabados": []
   },
   {
@@ -902,10 +902,10 @@
     "categoria": "alcobas",
     "nombre": "Alcoba Portofino",
     "imagenes": [
+      "/img/p_1781644083521_8ntqa.jpg",
       "/img/p_1781644087578_yywb9.jpg",
       "/img/p_1781644090441_dq49m.jpg",
-      "/img/p_1781644092250_y5uqe.jpg",
-      "/img/p_1781644083521_8ntqa.jpg"
+      "/img/p_1781644092250_y5uqe.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -918,7 +918,7 @@
       "pintura": "Poliuretano mate"
     },
     "certificados": [],
-    "descripcion": "Los listones de madera enmarcan la parte tapizada del cabecero. Las mesas de noche tienen frentes lisos y cubiertas claras.",
+    "descripcion": "",
     "acabados": []
   },
   {
@@ -926,11 +926,11 @@
     "categoria": "alcobas",
     "nombre": "Alcoba Roma",
     "imagenes": [
+      "/img/p_1781649466687_vhaqd.jpg",
       "/img/p_1781649469044_yv0l4.jpg",
       "/img/p_1781649470375_1n1d5.jpg",
       "/img/p_1781649471502_xp8up.jpg",
-      "/img/p_1781649472630_mylz6.jpg",
-      "/img/p_1781649466687_vhaqd.jpg"
+      "/img/p_1781649472630_mylz6.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -947,7 +947,7 @@
       "mascotas",
       "antifluido"
     ],
-    "descripcion": "Los paneles de microfibra se unen en zigzag en el centro del cabecero. Incluye cama, colchón súper pillow y dos mesas de noche.",
+    "descripcion": "Cama, colchón súper pillow + (2) mesas de noche",
     "acabados": []
   },
   {
@@ -955,10 +955,10 @@
     "categoria": "alcobas",
     "nombre": "Alcoba Temesis",
     "imagenes": [
+      "/img/p_1781633277190_3sht8.jpg",
       "/img/p_1781633280474_hcflb.jpg",
       "/img/p_1781633283856_u2ueb.jpg",
-      "/img/p_1781633285801_6agfg.jpg",
-      "/img/p_1781633277190_3sht8.jpg"
+      "/img/p_1781633285801_6agfg.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -971,7 +971,7 @@
       "pintura": "Poliuretano mate"
     },
     "certificados": [],
-    "descripcion": "Dos luces empotradas en el cabecero iluminan las mesas de noche. Las franjas de madera se alternan con paneles grises.",
+    "descripcion": "",
     "acabados": []
   },
   {
@@ -979,11 +979,11 @@
     "categoria": "alcobas",
     "nombre": "Alcoba Turqueza",
     "imagenes": [
+      "/img/p_1781633842038_md8u4.jpg",
       "/img/p_1781633844081_tsc8m.jpg",
       "/img/p_1781633845307_n58uz.jpg",
       "/img/p_1781633847151_36wrj.jpg",
-      "/img/p_1781633848891_9k7t5.jpg",
-      "/img/p_1781633842038_md8u4.jpg"
+      "/img/p_1781633848891_9k7t5.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -997,7 +997,7 @@
       "pintura": "Poliuretano"
     },
     "certificados": [],
-    "descripcion": "El tapizado se entrecruza dentro de un marco de madera. Dos cajones al pie de la cama dejan a mano las sábanas y las cobijas.",
+    "descripcion": "",
     "acabados": []
   },
   {
@@ -1006,6 +1006,7 @@
     "subcategoria": "cama_cunas",
     "nombre": "Cama cuna modular",
     "imagenes": [
+      "/img/p_1782418341902_v7ecm.jpg",
       "/img/p_1782418344147_2t6eq.jpg",
       "/img/p_1782418345752_wut1c.jpg",
       "/img/p_1782418347525_ikwz6.jpg",
@@ -1013,8 +1014,7 @@
       "/img/p_1782418350802_u767l.jpg",
       "/img/p_1782418352055_5tggo.jpg",
       "/img/p_1782418353362_qubu8.jpg",
-      "/img/p_1782418354303_2n4un.jpg",
-      "/img/p_1782418341902_v7ecm.jpg"
+      "/img/p_1782418354303_2n4un.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -1027,7 +1027,7 @@
       "pintura": "Colores personalizados"
     },
     "certificados": [],
-    "descripcion": "La cuna se transforma en una cama de 1 × 1,90 m con dos mesas de noche. Incluye colchón semiortopédico y lencería completa.",
+    "descripcion": "Cama de 1.0 Mt x 1.90 Mt \n(2) mesas de noche \n(1) Colchón semi ortopédico \n(1) Lencería completa",
     "acabados": []
   },
   {
@@ -1036,12 +1036,12 @@
     "subcategoria": "cunas_convertibles",
     "nombre": "Cuna convertible",
     "imagenes": [
+      "/img/p_1782419403930_p8ehv.jpg",
       "/img/p_1782419406033_im274.jpg",
       "/img/p_1782419407381_lyn9a.jpg",
       "/img/p_1782419408676_gj2dp.jpg",
       "/img/p_1782419410211_05onp.jpg",
-      "/img/p_1782419411604_6w6dl.jpg",
-      "/img/p_1782419403930_p8ehv.jpg"
+      "/img/p_1782419411604_6w6dl.jpg"
     ],
     "thumbPosX": "50",
     "thumbPosY": "50",
@@ -1051,7 +1051,7 @@
     "fondo": "",
     "materialesData": {},
     "certificados": [],
-    "descripcion": "El cabecero tapizado de la cuna se conserva al convertirla en cama. Incluye colchoneta, lencería completa, largueros de 1,90 m y tablado de 1 m.",
+    "descripcion": "Incluye: Colchoneta, lencería completa, largueros de 1.90 Mt. Tablado de 1.0 m",
     "acabados": []
   }
 ]

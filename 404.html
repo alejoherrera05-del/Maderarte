@@ -13,8 +13,12 @@
 <link rel="icon" type="image/png" sizes="32x32" href="https://maderartepopayan.com/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="https://maderartepopayan.com/icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="https://maderartepopayan.com/apple-touch-icon.png">
-<link rel="preload" as="image" href="/Portada-mobile.jpg" media="(max-width: 680px)">
-<link rel="preload" as="image" href="/Portada.png" media="(min-width: 681px)">
+<link rel="preload" as="image" href="/icons/tape-measure-mobile.webp" media="(max-width: 700px)">
+<link rel="preload" as="image" href="/icons/material-moodboard-mobile.webp" media="(max-width: 700px)">
+<link rel="preload" as="image" href="/icons/design-proposal-mobile.webp" media="(max-width: 700px)">
+<link rel="preload" as="image" href="/icons/tape-measure-clean.webp" media="(min-width: 701px)">
+<link rel="preload" as="image" href="/icons/material-moodboard-clean.webp" media="(min-width: 701px)">
+<link rel="preload" as="image" href="/icons/design-proposal-clean.webp" media="(min-width: 701px)">
 <meta name="theme-color" content="#181512">
 <meta property="og:title" content="Página no encontrada | Maderarte">
 <meta property="og:description" content="La página solicitada no está disponible. Regresa al catálogo de Maderarte Popayán.">
@@ -39,6 +43,8 @@
 if(new URLSearchParams(window.location.search).has("precios")){
   document.querySelector('meta[name="robots"]')?.setAttribute("content", "noindex, nofollow, noarchive");
 }
+document.documentElement.classList.add("js-focus-reveal");
+document.documentElement.classList.add("js-focus-timeline");
 </script>
 <script type="application/ld+json">
 {
@@ -60,7 +66,7 @@ if(new URLSearchParams(window.location.search).has("precios")){
       "url":"https://maderartepopayan.com/",
       "logo":"https://maderartepopayan.com/logomaderarte2026.png",
       "image":"https://maderartepopayan.com/Portada.png",
-      "description":"Sede principal de Maderarte, frente al Éxito de la Panamericana. Salas, comedores, alcobas y muebles infantiles.",
+      "description":"Muebles y decoración en Popayán con más de 20 años de experiencia, dos showrooms y asesoría personalizada.",
       "telephone":"+573117476465",
       "address":{
         "@type":"PostalAddress",
@@ -84,12 +90,12 @@ if(new URLSearchParams(window.location.search).has("precios")){
         "https://www.tiktok.com/@maderarte.popayan"
       ],
       "hasMap":"https://www.google.com/maps/search/?api=1&query=Transversal+9+%236N-26+Popay%C3%A1n",
-      "knowsAbout":["muebles en Popayán","salas","comedores","alcobas","sofás cama","decoración de interiores","mobiliario a medida"]
+      "knowsAbout":["muebles en Popayán","salas","comedores","alcobas","sofá camas","decoración de interiores","mobiliario a medida"]
     },
     {
       "@type":"FurnitureStore",
       "@id":"https://maderartepopayan.com/#terraplaza",
-      "name":"Maderarte Popayán · Sede Terraplaza",
+      "name":"Maderarte Popayán · Terraplaza",
       "url":"https://maderartepopayan.com/contacto/",
       "image":"https://maderartepopayan.com/Portada.png",
       "telephone":"+573117476465",
@@ -716,6 +722,298 @@ h1{
   line-height:1.55;
 }
 
+.focus-section{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 86% 10%, rgba(255,122,24,.08), transparent 290px),
+    radial-gradient(circle at 0% 58%, rgba(159,122,72,.08), transparent 260px),
+    var(--paper);
+}
+.focus-wrap{
+  width:min(100%, 1180px);
+  margin:0 auto;
+}
+.focus-intro{
+  max-width:620px;
+  margin-bottom:clamp(44px, 8vw, 104px);
+}
+.focus-intro h2{
+  margin-top:16px;
+  font-family:var(--serif);
+  font-size:clamp(3.35rem, 7vw, 7.2rem);
+  font-weight:400;
+  line-height:.92;
+  letter-spacing:-.024em;
+}
+.focus-intro p{
+  max-width:540px;
+  margin-top:22px;
+  color:var(--muted);
+  font-size:1.08rem;
+  line-height:1.78;
+}
+.focus-sequence{
+  display:grid;
+  gap:clamp(58px, 10vw, 128px);
+}
+.focus-step{
+  --focus-progress:.02;
+  --focus-opacity:0;
+  --focus-parallax:0px;
+  --focus-parallax-soft:0px;
+  --focus-parallax-light:0px;
+  --tape-cut:58%;
+  --tape-x:44px;
+  --tape-rotate:-2deg;
+  position:relative;
+  display:grid;
+  grid-template-columns:minmax(300px, .78fr) minmax(0, 1.02fr);
+  gap:clamp(42px, 7vw, 118px);
+  align-items:center;
+  min-height:430px;
+  isolation:isolate;
+}
+.focus-step.is-visible{
+  --focus-progress:1;
+  --focus-opacity:1;
+  --focus-asset-opacity:1;
+  --focus-parallax:0px;
+  --focus-parallax-soft:0px;
+  --focus-parallax-light:0px;
+  --tape-cut:0%;
+  --tape-x:0px;
+  --tape-rotate:1deg;
+}
+.focus-step:nth-child(even){
+  grid-template-columns:minmax(0, 1.02fr) minmax(300px, .78fr);
+}
+.focus-step:nth-child(even) .focus-copy{order:2}
+.focus-step:nth-child(even) .focus-visual{order:1}
+.focus-step::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:clamp(-38px, -4vw, -20px);
+  height:1px;
+  background:linear-gradient(90deg, rgba(24,21,18,.16), transparent 74%);
+}
+.focus-copy{
+  position:relative;
+  z-index:4;
+  max-width:440px;
+}
+html.js-focus-reveal .focus-step .focus-number,
+html.js-focus-reveal .focus-step .focus-copy h3,
+html.js-focus-reveal .focus-step .focus-copy p{
+  opacity:0;
+  transform:translate3d(0, 22px, 0);
+  transition:
+    opacity .86s var(--ease-lux),
+    transform .92s var(--ease-lux);
+  will-change:opacity, transform;
+}
+html.js-focus-reveal .focus-step.is-visible .focus-number,
+html.js-focus-reveal .focus-step.is-visible .focus-copy h3,
+html.js-focus-reveal .focus-step.is-visible .focus-copy p{
+  opacity:1;
+  transform:none;
+}
+html.js-focus-reveal .focus-step.is-visible .focus-number{transition-delay:.08s}
+html.js-focus-reveal .focus-step.is-visible .focus-copy h3{transition-delay:.16s}
+html.js-focus-reveal .focus-step.is-visible .focus-copy p{transition-delay:.28s}
+.focus-number{
+  display:block;
+  color:var(--copper);
+  font-weight:780;
+  letter-spacing:.16em;
+  font-size:.9rem;
+}
+.focus-copy h3{
+  margin-top:18px;
+  font-family:var(--serif);
+  font-size:clamp(3rem, 5.8vw, 5.75rem);
+  font-weight:400;
+  line-height:.94;
+  letter-spacing:-.024em;
+}
+.focus-copy h3::after{
+  content:"";
+  display:block;
+  width:26px;
+  height:2px;
+  margin:20px 0 0;
+  background:var(--copper);
+}
+.focus-copy p{
+  margin-top:16px;
+  color:var(--muted);
+  font-size:1.06rem;
+  line-height:1.68;
+}
+.focus-visual{
+  position:relative;
+  min-height:340px;
+  pointer-events:none;
+  transform:translateY(var(--focus-parallax));
+  transition:transform .16s linear;
+  z-index:1;
+  backface-visibility:hidden;
+  -webkit-backface-visibility:hidden;
+}
+.focus-visual img{
+  display:block;
+  max-width:100%;
+  height:auto;
+  user-select:none;
+  -webkit-user-drag:none;
+}
+.focus-photo{
+  position:absolute;
+  display:block;
+  max-width:none;
+  opacity:var(--focus-asset-opacity, 0);
+  filter:drop-shadow(0 24px 26px rgba(24,21,18,.11));
+  transition:opacity 1.08s var(--ease-lux), transform 1.12s var(--ease-lux), filter 1.12s var(--ease-lux);
+  backface-visibility:hidden;
+  -webkit-backface-visibility:hidden;
+  will-change:opacity, transform;
+}
+.focus-photo-mood{
+  width:min(540px, 42vw);
+  right:5%;
+  top:-8px;
+  transform:translate3d(22px, 32px, 0) rotate(-5deg) scale(.94);
+}
+.focus-photo-proposal{
+  width:min(610px, 45vw);
+  left:5%;
+  top:34px;
+  transform:translate3d(-6px, 56px, 0) rotate(7deg) scale(.94);
+}
+.focus-step.is-visible .focus-photo-proposal{
+  opacity:var(--focus-asset-opacity, 1);
+  transform:translate3d(0, var(--focus-parallax-light), 0) rotate(2.5deg) scale(1);
+}
+.focus-step.is-visible .focus-photo-mood{
+  opacity:var(--focus-asset-opacity, 1);
+  transform:translate3d(0, var(--focus-parallax-soft), 0) rotate(-2.5deg) scale(1);
+}
+.focus-piece{
+  position:absolute;
+  display:block;
+  max-width:none;
+  opacity:0;
+  filter:drop-shadow(0 26px 30px rgba(24,21,18,.16));
+  transition:
+    opacity .82s var(--ease-lux),
+    transform .92s var(--ease-lux),
+    filter .92s var(--ease-lux);
+  transition-delay:var(--piece-delay, 0ms);
+  transform:translate3d(var(--piece-start-x, 0), var(--piece-start-y, 26px), 0) rotate(var(--piece-start-rotate, 0deg)) scale(.92);
+}
+.focus-step.is-visible .focus-piece{
+  opacity:1;
+  transform:translate3d(var(--piece-x, 0), calc(var(--piece-y, 0px) + var(--focus-parallax-soft)), 0) rotate(var(--piece-rotate, 0deg)) scale(1);
+}
+.mood-boucle{width:250px;left:86px;top:18px;--piece-x:0px;--piece-y:0px;--piece-rotate:-8deg;--piece-start-x:-34px;--piece-start-y:50px;--piece-start-rotate:-16deg;--piece-delay:0ms}
+.mood-linen{width:220px;left:262px;top:24px;--piece-x:0px;--piece-y:0px;--piece-rotate:7deg;--piece-start-x:-72px;--piece-start-y:34px;--piece-start-rotate:0deg;--piece-delay:90ms}
+.mood-dark{width:226px;left:108px;top:214px;--piece-x:0px;--piece-y:0px;--piece-rotate:-12deg;--piece-start-x:24px;--piece-start-y:-24px;--piece-start-rotate:-4deg;--piece-delay:180ms}
+.mood-wood-light{width:232px;left:338px;top:196px;--piece-x:0px;--piece-y:0px;--piece-rotate:8deg;--piece-start-x:-60px;--piece-start-y:-12px;--piece-start-rotate:2deg;--piece-delay:270ms}
+.mood-wood-dark{width:238px;left:246px;top:316px;--piece-x:0px;--piece-y:0px;--piece-rotate:8deg;--piece-start-x:-28px;--piece-start-y:-34px;--piece-start-rotate:0deg;--piece-delay:360ms}
+.mood-metal{width:128px;left:478px;top:392px;--piece-x:0px;--piece-y:0px;--piece-rotate:10deg;--piece-start-x:-34px;--piece-start-y:-44px;--piece-start-rotate:0deg;--piece-delay:450ms}
+.focus-tape-clip{
+  position:absolute;
+  inset:0 -2% 0 -8%;
+  clip-path:inset(0 0 0 var(--tape-cut));
+  -webkit-clip-path:inset(0 0 0 var(--tape-cut));
+  transform-origin:82% 42%;
+  transform:translateX(var(--tape-x)) rotate(var(--tape-rotate));
+  opacity:var(--focus-opacity);
+  transition:clip-path 1.22s var(--ease-lux), -webkit-clip-path 1.22s var(--ease-lux), opacity .96s var(--ease-lux), transform 1.22s var(--ease-lux);
+  backface-visibility:hidden;
+  -webkit-backface-visibility:hidden;
+  will-change:clip-path, opacity, transform;
+}
+.focus-tape-clip img{
+  width:min(700px, 58vw);
+  filter:none;
+}
+.focus-mood{
+  min-height:700px;
+}
+.focus-advisory{
+  min-height:560px;
+}
+.focus-closing{
+  display:none;
+  max-width:760px;
+  margin:clamp(76px, 12vw, 150px) auto 0;
+  text-align:center;
+}
+.focus-closing h3{
+  font-family:var(--serif);
+  font-size:clamp(3rem, 6vw, 6.2rem);
+  font-weight:400;
+  line-height:.94;
+  letter-spacing:-.02em;
+}
+.focus-closing .btn{
+  margin-top:28px;
+}
+.focus-scroll-note{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin-top:30px;
+  color:var(--copper);
+  font-size:.72rem;
+  font-weight:760;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+}
+.focus-scroll-note::before{
+  content:"";
+  width:26px;
+  height:26px;
+  border-left:1.5px solid var(--copper);
+  border-bottom:1.5px solid var(--copper);
+  border-radius:0 0 0 22px;
+  transform:rotate(-32deg);
+}
+.focus-closing span{
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:16px;
+  padding-bottom:0;
+  color:rgba(24,21,18,.48);
+  font-size:.76rem;
+  font-weight:680;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+}
+.focus-closing span::before{
+  content:"";
+  width:54px;
+  height:1px;
+  background:linear-gradient(90deg, transparent, rgba(24,21,18,.25), transparent);
+}
+.focus-closing span::after{
+  content:"";
+  width:6px;
+  height:6px;
+  border-radius:999px;
+  background:var(--copper);
+  box-shadow:0 0 0 5px rgba(255,122,24,.08);
+  animation:discover-breathe 2.8s var(--ease-lux) infinite;
+}
+@keyframes discover-breathe{
+  0%,100%{transform:scale(.72);opacity:.42}
+  45%,58%{transform:scale(1);opacity:1}
+}
 
 .collections{
   background:
@@ -754,6 +1052,7 @@ h1{
   align-self:center;
 }
 .collections-editorial .section-kicker,
+.focus-intro .section-kicker,
 .stage-collections .section-kicker{
   color:#6f6861;
   font-size:.78rem;
@@ -762,6 +1061,7 @@ h1{
   text-transform:none;
 }
 .collections-editorial .section-kicker::before,
+.focus-intro .section-kicker::before,
 .stage-collections .section-kicker::before{
   width:18px;
   height:1px;
@@ -2851,6 +3151,73 @@ h1{
   -webkit-tap-highlight-color:transparent;
   will-change:left;
 }
+.history-timeline{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:0;
+  margin-top:32px;
+  border-top:1px solid rgba(255,255,255,.16);
+}
+.history-timeline span{
+  position:relative;
+  padding-top:18px;
+  color:rgba(255,255,255,.48);
+  font-size:.68rem;
+  font-weight:820;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  text-align:center;
+}
+.history-timeline span::before{
+  content:"";
+  position:absolute;
+  top:-5px;
+  left:50%;
+  width:10px;
+  height:10px;
+  transform:translateX(-50%);
+  border:1px solid rgba(255,180,94,.55);
+  border-radius:999px;
+  background:#171310;
+}
+.history-timeline span.is-active{
+  color:#ffb45e;
+}
+.history-timeline span.is-active::before{
+  background:#ffb45e;
+  box-shadow:0 0 0 6px rgba(255,180,94,.12);
+}
+.metrics{
+  display:grid;
+  grid-template-columns:repeat(4, 1fr);
+  margin-top:clamp(44px, 6vw, 84px);
+  border-top:1px solid rgba(255,255,255,.18);
+  border-left:1px solid rgba(255,255,255,.18);
+}
+.metric{
+  min-height:150px;
+  padding:24px;
+  border-right:1px solid rgba(255,255,255,.18);
+  border-bottom:1px solid rgba(255,255,255,.18);
+  background:linear-gradient(145deg, rgba(255,255,255,.055), rgba(255,255,255,.015));
+}
+.metric strong{
+  display:block;
+  color:#ffb45e;
+  font-family:var(--serif);
+  font-size:clamp(2.4rem, 4vw, 4.8rem);
+  font-weight:400;
+  line-height:1;
+}
+.metric span{
+  display:block;
+  margin-top:10px;
+  color:rgba(255,255,255,.68);
+  font-size:.74rem;
+  font-weight:820;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
 
 .warranty-layout{
   display:grid;
@@ -2918,15 +3285,72 @@ h1{
 }
 .contact-panel{
   display:grid;
-  grid-template-columns:minmax(0,1fr) auto;
-  gap:clamp(32px,6vw,90px);
-  align-items:end;
+  grid-template-columns:minmax(0, 1fr) minmax(320px, .48fr);
+  gap:clamp(32px, 6vw, 90px);
+  align-items:start;
 }
-.contact p{color:var(--muted);line-height:1.6}
-.contact-panel p{margin-top:18px;max-width:57ch;text-wrap:pretty}
-.contact-card{display:flex;align-items:center;flex-wrap:wrap;gap:14px 22px}
-.locations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7%}
-.location h3{font:550 clamp(1.45rem,2vw,2.1rem)/1.17 var(--display-sans);letter-spacing:-.035em}
+.contact h2{
+  font-size:clamp(3.35rem, 6.4vw, 6.9rem);
+  max-width:820px;
+}
+.contact p{
+  max-width:680px;
+  margin-top:24px;
+  color:var(--muted);
+  line-height:1.68;
+}
+.contact-card{
+  padding:28px;
+  border-left:2px solid var(--orange-hot);
+  background:linear-gradient(135deg, rgba(255,255,255,.34), rgba(255,255,255,.12));
+  border-top:1px solid rgba(255,255,255,.46);
+  border-right:1px solid rgba(255,255,255,.26);
+  border-bottom:1px solid rgba(255,255,255,.22);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.44), 0 22px 64px rgba(24,21,18,.08);
+  -webkit-backdrop-filter:blur(22px) saturate(1.35);
+  backdrop-filter:blur(22px) saturate(1.35);
+}
+.contact-card strong{
+  display:block;
+  font-family:var(--display-sans);
+  font-size:1.48rem;
+  font-weight:560;
+  line-height:1.08;
+  letter-spacing:-.035em;
+}
+.contact-card .btn{width:100%;margin-top:22px}
+.locations{
+  display:grid;
+  grid-template-columns:repeat(2, minmax(0, 1fr));
+  gap:18px;
+  margin-top:clamp(38px, 5vw, 72px);
+}
+.location{
+  padding:28px;
+  border:1px solid var(--line);
+}
+.location h3{
+  font-family:var(--display-sans);
+  font-size:1.46rem;
+  font-weight:620;
+  letter-spacing:-.035em;
+}
+.location p{
+  margin-top:12px;
+  color:var(--muted);
+  line-height:1.55;
+}
+.location a{
+  display:inline-flex;
+  margin-top:20px;
+  padding-bottom:8px;
+  border-bottom:1px solid currentColor;
+  color:var(--ink);
+  font-size:.76rem;
+  font-weight:840;
+  letter-spacing:.15em;
+  text-transform:uppercase;
+}
 
 .footer{
   padding:54px clamp(20px, 4vw, 72px);
@@ -2969,6 +3393,114 @@ h1{
   opacity:1;
   transform:none;
   filter:none;
+}
+html.js-focus-reveal .focus-section .reveal:not(.visible){
+  opacity:0;
+  transform:translate3d(0, 34px, 0) scale(.988);
+  filter:blur(8px);
+}
+html.js-focus-reveal .focus-section .reveal.visible{
+  opacity:1;
+  transform:none;
+  filter:none;
+}
+html.js-focus-reveal .focus-step:not(.is-visible) .focus-photo,
+html.js-focus-reveal .focus-step:not(.is-visible) .focus-piece,
+html.js-focus-reveal .focus-step:not(.is-visible) .focus-tape-clip{
+  opacity:0;
+}
+html.js-focus-timeline .focus-step .focus-number,
+html.js-focus-timeline .focus-step .focus-copy h3,
+html.js-focus-timeline .focus-step .focus-copy p{
+  opacity:var(--focus-text-opacity, 0);
+  transform:translate3d(0, var(--focus-text-y, 30px), 0);
+  transition:none;
+}
+html.js-focus-timeline .focus-step.is-visible .focus-number,
+html.js-focus-timeline .focus-step.is-visible .focus-copy h3,
+html.js-focus-timeline .focus-step.is-visible .focus-copy p{
+  opacity:var(--focus-text-opacity, 1);
+  transform:translate3d(0, var(--focus-text-y, 0px), 0);
+}
+html.js-focus-timeline .focus-section .reveal{
+  transition:none;
+}
+html.js-focus-timeline .focus-step .reveal,
+html.js-focus-timeline .focus-step .reveal.visible,
+html.js-focus-timeline .focus-step .reveal:not(.visible){
+  opacity:1;
+  transform:none;
+  filter:none;
+}
+html.js-focus-timeline .focus-section .reveal:not(.visible){
+  opacity:var(--focus-block-opacity, 0);
+  transform:translate3d(0, var(--focus-block-y, 34px), 0) scale(var(--focus-block-scale, .985));
+  filter:none;
+}
+html.js-focus-timeline .focus-section .reveal.visible{
+  opacity:var(--focus-block-opacity, 1);
+  transform:translate3d(0, var(--focus-block-y, 0px), 0) scale(var(--focus-block-scale, 1));
+  filter:none;
+}
+html.js-focus-timeline .focus-section .focus-step .reveal,
+html.js-focus-timeline .focus-section .focus-step .reveal.visible,
+html.js-focus-timeline .focus-section .focus-step .reveal:not(.visible){
+  opacity:1;
+  transform:none;
+  filter:none;
+}
+html.js-focus-timeline .focus-photo{
+  transition:none;
+}
+html.js-focus-timeline .focus-photo-mood{
+  opacity:var(--focus-asset-opacity, 0);
+  transform:translate3d(0, calc(var(--focus-photo-y, 36px) + var(--focus-parallax-soft)), 0) rotate(var(--focus-photo-rotate, -5deg)) scale(var(--focus-photo-scale, .94));
+}
+html.js-focus-timeline .focus-photo-proposal{
+  opacity:var(--focus-asset-opacity, 0);
+  transform:translate3d(0, calc(var(--focus-photo-y, 48px) + var(--focus-parallax-light)), 0) rotate(var(--focus-photo-rotate, 7deg)) scale(var(--focus-photo-scale, .94));
+}
+html.js-focus-timeline .focus-tape-clip{
+  transition:none;
+}
+html.js-focus-timeline .focus-step:not(.is-visible) .focus-photo,
+html.js-focus-timeline .focus-step:not(.is-visible) .focus-piece,
+html.js-focus-timeline .focus-step:not(.is-visible) .focus-tape-clip{
+  opacity:var(--focus-asset-opacity, 0);
+}
+@supports (-webkit-touch-callout:none){
+  html.js-focus-reveal .focus-section .reveal{
+    transition-duration:.96s;
+  }
+  html.js-focus-reveal .focus-section .reveal:not(.visible){
+    filter:none;
+    transform:translate3d(0, 34px, 0) scale(.985);
+  }
+  html.js-focus-reveal .focus-step .focus-number,
+  html.js-focus-reveal .focus-step .focus-copy h3,
+  html.js-focus-reveal .focus-step .focus-copy p{
+    transform:translate3d(0, 28px, 0);
+  }
+  .focus-photo,
+  .focus-piece,
+  .focus-tape-clip{
+    transform-style:flat;
+    -webkit-transform-style:flat;
+  }
+}
+@media (max-width:700px){
+  .focus-section .focus-step .focus-copy,
+  .focus-section .focus-step .focus-copy.reveal,
+  .focus-section .focus-step .focus-copy.reveal:not(.visible),
+  .focus-section .focus-step .focus-copy.reveal.visible,
+  .focus-section .focus-step .focus-number,
+  .focus-section .focus-step .focus-copy h3,
+  .focus-section .focus-step .focus-copy p{
+    opacity:1 !important;
+    transform:none !important;
+    visibility:visible !important;
+    filter:none !important;
+  }
 }
 .catalog-grid.visible .product-card{
   animation:catalogCardReveal .72s var(--ease-lux) both;
@@ -3043,6 +3575,7 @@ h1{
   .warranty-layout,
   .contact-panel{grid-template-columns:1fr}
   .process-grid,
+  .metrics,
   .locations,
   .catalog-grid{grid-template-columns:1fr 1fr}
   .collection-flow{grid-template-columns:repeat(2, minmax(0, 1fr))}
@@ -3212,6 +3745,161 @@ h1{
   .signature-item::after{inset:10px;border-radius:17px}
   .signature-item img{width:76px;height:76px}
   .signature-item strong{font-size:1.72rem}
+  .focus-section{
+    padding:76px 20px 66px;
+    background:
+      radial-gradient(circle at 80% 8%, rgba(255,122,24,.052), transparent 190px),
+      linear-gradient(180deg, rgba(255,255,255,.34), rgba(255,255,255,0) 42%),
+      var(--paper);
+  }
+  .focus-wrap{
+    width:100%;
+    max-width:430px;
+  }
+  .focus-intro{
+    margin-bottom:26px;
+  }
+  .focus-intro .section-kicker{
+    color:#6f6861;
+    font-size:.78rem;
+    letter-spacing:.075em;
+  }
+  .focus-intro .section-kicker::before{
+    width:18px;
+    height:1px;
+  }
+  .focus-intro p,
+  .focus-copy p{
+    font-size:.98rem;
+    line-height:1.64;
+  }
+  .focus-sequence{
+    position:relative;
+    display:grid;
+    gap:72px;
+    min-height:0;
+  }
+  .focus-step,
+  .focus-step:nth-child(even){
+    position:relative;
+    inset:auto;
+    width:100%;
+    display:grid;
+    grid-template-columns:minmax(0, 1fr);
+    gap:24px;
+    min-height:0;
+    padding-bottom:48px;
+  }
+  .focus-step:nth-child(even) .focus-copy,
+  .focus-step:nth-child(even) .focus-visual{
+    order:initial;
+  }
+  .focus-copy{
+    width:100%;
+    max-width:none;
+    z-index:5;
+  }
+  .focus-copy h3{
+    max-width:8ch;
+    margin-top:18px;
+    font-size:clamp(2.35rem, 10.4vw, 3.35rem);
+    line-height:.96;
+    letter-spacing:-.025em;
+  }
+  .focus-copy h3::after{
+    width:28px;
+    margin-top:18px;
+  }
+  .focus-number{
+    font-size:.84rem;
+  }
+  .focus-copy p{
+    width:100%;
+    max-width:29ch;
+  }
+  .focus-visual{
+    position:relative;
+    inset:auto;
+    width:100%;
+    min-height:0;
+    margin:0;
+    z-index:1;
+  }
+  .focus-step::after{
+    left:0;
+    right:0;
+    width:auto;
+    bottom:0;
+    background:linear-gradient(90deg, rgba(24,21,18,.11), transparent 82%);
+  }
+  .focus-step-tape,
+  .focus-step-mood,
+  .focus-step-proposal{
+    top:auto;
+  }
+  .focus-step-tape .focus-visual{
+    left:auto;
+    top:auto;
+    width:100%;
+    height:176px;
+    margin-top:-12px;
+  }
+  .focus-tape-clip{
+    inset:0 -18px 0 0;
+    overflow:hidden;
+    clip-path:inset(0 0 0 var(--tape-cut));
+    transform-origin:82% 46%;
+    transform:translateX(calc(var(--tape-x) * .28)) rotate(-3deg);
+  }
+  .focus-tape-clip img{
+    position:absolute;
+    right:-6px;
+    top:8px;
+    width:min(410px, 108vw);
+    max-width:none;
+  }
+  .focus-mood{
+    left:auto;
+    top:auto;
+    width:100%;
+    height:332px;
+    margin-top:-6px;
+  }
+  .focus-photo-mood{
+    width:min(330px, 90vw);
+    left:auto;
+    right:-12px;
+    top:4px;
+  }
+  .focus-advisory{
+    left:auto;
+    top:auto;
+    width:100%;
+    height:306px;
+    margin-top:-4px;
+  }
+  .focus-photo-proposal{
+    width:min(354px, 94vw);
+    left:auto;
+    right:-18px;
+    top:2px;
+  }
+  .focus-closing{
+    display:none;
+  }
+  .focus-closing::after{
+    content:"M";
+    display:grid;
+    place-items:center;
+    width:24px;
+    height:24px;
+    margin:18px auto 0;
+    border:1px solid rgba(24,21,18,.28);
+    border-radius:50%;
+    color:rgba(24,21,18,.42);
+    font-family:var(--brand);
+    font-size:.8rem;
+  }
   .process-grid,
   .locations,
   .catalog-grid{grid-template-columns:1fr}
@@ -3671,6 +4359,24 @@ h1{
     font-size:.62rem;
     background:rgba(255,255,255,.08);
   }
+  .metrics{
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    border:0;
+  }
+  .metric{
+    min-height:104px;
+    padding:16px;
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:18px;
+    background:rgba(255,255,255,.035);
+  }
+  .metric strong{font-size:2.45rem}
+  .metric span{
+    font-size:.62rem;
+    letter-spacing:.13em;
+    line-height:1.35;
+  }
   .story h2{font-size:clamp(3rem, 12vw, 4.25rem)}
   .history-compare{
     width:100%;
@@ -3956,6 +4662,427 @@ h1{
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
+/* Laboratorio: colecciones con plataforma rotativa */
+.stage-collections{
+  padding-top:clamp(36px,6vw,86px);
+  padding-bottom:clamp(18px,4vw,44px);
+  background:
+    radial-gradient(circle at 61% 28%, rgba(255,255,255,.82), rgba(255,255,255,0) 36%),
+    linear-gradient(180deg, var(--paper, #f4f5f7) 0%, #f3f4f6 100%);
+  overflow:hidden;
+}
+
+.stage-collections .collections-grid{
+  width:min(1320px,100%);
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:minmax(260px,340px) minmax(0,1fr);
+  gap:clamp(30px,5vw,70px);
+  align-items:center;
+}
+
+.stage-collections .editorial h2{
+  margin:24px 0 18px;
+  max-width:390px;
+  font-family:var(--serif);
+  font-weight:400;
+  font-size:clamp(52px,6.4vw,78px);
+  line-height:.94;
+  letter-spacing:-.03em;
+}
+
+.stage-collections .intro{
+  max-width:310px;
+  color:var(--muted);
+  font-size:16px;
+  line-height:1.65;
+}
+
+.stage-collections .turn-cue{
+  margin-top:72px;
+  display:flex;
+  align-items:center;
+  gap:16px;
+  color:#35302b;
+  font-size:12px;
+  font-weight:850;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+}
+
+.stage-collections .turn-cue::after{
+  content:"";
+  width:52px;
+  height:1px;
+  background:rgba(24,21,18,.26);
+}
+
+.stage-collections .turn-button{
+  width:32px;
+  height:32px;
+  border:1px solid rgba(255,122,24,.6);
+  color:var(--copper);
+  border-radius:50%;
+  background:transparent;
+  display:grid;
+  place-items:center;
+  cursor:pointer;
+  transition:transform .25s var(--ease), background .25s var(--ease);
+}
+
+.stage-collections .turn-button:hover{transform:translateX(3px);background:rgba(255,122,24,.08)}
+
+.stage-collections .stage{
+  position:relative;
+  min-height:540px;
+  perspective:1200px;
+  overflow:visible;
+  user-select:none;
+  touch-action:pan-y pinch-zoom;
+  -webkit-user-select:none;
+  -webkit-tap-highlight-color:transparent;
+  cursor:grab;
+}
+
+.stage-collections .stage.is-dragging{cursor:grabbing}
+
+.stage-collections .swipe-rail{
+  position:absolute;
+  inset:0;
+  z-index:140;
+  background:transparent;
+  overflow-x:auto;
+  overflow-y:hidden;
+  display:flex;
+  scroll-snap-type:x proximity;
+  scroll-behavior:smooth;
+  overscroll-behavior-x:contain;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:none;
+  touch-action:pan-x pan-y pinch-zoom;
+  cursor:grab;
+  -webkit-tap-highlight-color:transparent;
+}
+
+.stage-collections .swipe-rail::-webkit-scrollbar{display:none}
+.stage-collections .stage.is-dragging .swipe-rail{cursor:grabbing}
+
+.stage-collections .swipe-track{
+  display:flex;
+  min-width:500%;
+  height:100%;
+}
+
+.stage-collections .swipe-stop{
+  flex:0 0 20%;
+  height:100%;
+  scroll-snap-align:center;
+  scroll-snap-stop:normal;
+}
+
+.stage-collections .stage::before{
+  content:"";
+  position:absolute;
+  left:50%;
+  top:50%;
+  width:78%;
+  height:34%;
+  border-radius:50%;
+  transform:translate(-50%, -50%);
+  background:radial-gradient(ellipse at center, rgba(255,255,255,.9), rgba(255,255,255,.36) 42%, rgba(255,255,255,0) 72%);
+  filter:blur(18px);
+  pointer-events:none;
+  z-index:0;
+}
+
+.stage-collections .stage::after{
+  content:"";
+  position:absolute;
+  left:50%;
+  bottom:0;
+  width:min(92%, 850px);
+  height:70px;
+  border-radius:50%;
+  transform:translateX(-50%) scaleX(var(--platform-scale, 1));
+  background:radial-gradient(ellipse at center, rgba(78,62,48,.14) 0 28%, rgba(78,62,48,.07) 48%, rgba(78,62,48,0) 74%);
+  box-shadow:0 18px 38px rgba(70,57,45,.10);
+  pointer-events:none;
+  z-index:72;
+  opacity:.62;
+  transition:transform .38s var(--ease-apple), box-shadow .38s var(--ease-apple), opacity .38s var(--ease-apple);
+}
+
+.stage-collections .platform{
+  position:absolute;
+  left:50%;
+  bottom:18px;
+  width:min(91%, 848px);
+  transform:translateX(-50%) rotateX(0deg) scaleX(var(--platform-scale, 1));
+  z-index:84;
+  pointer-events:none;
+  opacity:1;
+  filter:drop-shadow(0 14px 22px rgba(61,50,42,.10)) brightness(var(--platform-bright, 1)) contrast(1.03);
+  transform-origin:50% 55%;
+  transition:transform .38s var(--ease-apple), filter .38s var(--ease-apple);
+}
+
+.stage-collections .scene{
+  position:absolute;
+  left:50%;
+  bottom:58px;
+  width:clamp(210px,26vw,356px);
+  border:0;
+  padding:0;
+  background:transparent;
+  cursor:pointer;
+  transform-style:preserve-3d;
+  transition:transform .56s var(--ease-apple), opacity .56s var(--ease-apple), filter .56s var(--ease-apple);
+  z-index:var(--z);
+  opacity:var(--o,1);
+  filter:saturate(var(--sat,1)) brightness(var(--bright,1)) blur(var(--blur,0));
+  transform:translateX(-50%) translate3d(var(--tx,0), var(--ty,0), var(--tz,0)) rotateY(var(--ry,0)) scale(var(--scale,1));
+  transform-origin:50% 88%;
+  touch-action:pan-y pinch-zoom;
+  backface-visibility:hidden;
+  will-change:transform, opacity;
+  contain:layout style;
+  overflow:visible;
+}
+
+.stage-collections .stage.is-dragging .scene,
+.stage-collections .stage.is-dragging .scene img,
+.stage-collections .stage.is-dragging .scene-label,
+.stage-collections .stage.is-dragging .platform{
+  transition:none!important;
+}
+
+.stage-collections .scene img{
+  display:block;
+  width:100%;
+  height:auto;
+  pointer-events:none;
+  filter:drop-shadow(0 10px 14px rgba(61,50,42,var(--shadow,.035)));
+  transition:filter .68s var(--ease), opacity .68s var(--ease);
+  touch-action:pan-y pinch-zoom;
+  backface-visibility:hidden;
+  will-change:opacity;
+}
+@supports (-webkit-touch-callout:none){
+  .stage-collections .scene{
+    filter:none!important;
+  }
+  .stage-collections .scene img{
+    filter:drop-shadow(0 10px 14px rgba(61,50,42,.045));
+  }
+}
+
+.stage-collections .scene-label{
+  position:absolute;
+  left:50%;
+  top:-70px;
+  width:140px;
+  transform:translateX(-50%);
+  text-align:center;
+  color:#201b17;
+  pointer-events:none;
+  z-index:999;
+  opacity:1;
+  text-shadow:0 1px 14px rgba(248,247,244,.82);
+  transition:opacity .45s var(--ease), transform .45s var(--ease);
+}
+
+.stage-collections .scene.is-active .scene-label{
+  opacity:1;
+  transform:translateX(-50%) translateY(-2px) scale(1);
+}
+
+.stage-collections .scene:not(.is-active) .scene-label{
+  opacity:0;
+  transform:translateX(-50%) translateY(10px) scale(.78);
+}
+
+.stage-collections .scene-label .num{
+  display:block;
+  color:var(--copper);
+  font-family:var(--serif);
+  font-size:34px;
+  line-height:1;
+}
+
+.stage-collections .scene-label .name{
+  display:block;
+  margin-top:5px;
+  font-size:11px;
+  font-weight:850;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+}
+
+.stage-collections .scene-label .line{
+  display:block;
+  width:28px;
+  height:2px;
+  background:var(--copper);
+  margin:8px auto 0;
+}
+
+.stage-collections .stage-indicators{
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:0;
+  max-width:560px;
+  margin:4px auto 0;
+  border-top:1px solid rgba(24,21,18,.12);
+  border-bottom:1px solid rgba(24,21,18,.12);
+}
+
+.stage-collections .stage-indicators button{
+  position:relative;
+  border:0;
+  background:transparent;
+  padding:22px 8px 19px;
+  color:#827b76;
+  font-family:var(--serif);
+  font-size:28px;
+  cursor:pointer;
+  transition:color .24s var(--ease-apple), transform .18s var(--ease-apple);
+}
+.stage-collections .stage-indicators button:active{transform:scale(.94)}
+
+.stage-collections .stage-indicators button::after{
+  content:"";
+  position:absolute;
+  left:50%;
+  bottom:11px;
+  width:28px;
+  height:2px;
+  transform:translateX(-50%);
+  background:var(--copper);
+  transform:translateX(-50%) scaleX(0);
+  transform-origin:center;
+  transition:transform .28s var(--ease-apple);
+}
+
+.stage-collections .stage-indicators button.active{color:var(--copper)}
+.stage-collections .stage-indicators button.active::after{transform:translateX(-50%) scaleX(1)}
+
+.stage-collections .mobile-gesture{
+  display:none;
+  margin:18px auto 0;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  color:#74706d;
+  font-size:11px;
+  font-weight:850;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+}
+
+.stage-collections .mobile-gesture .hand{
+  width:23px;
+  height:23px;
+  display:inline-block;
+  border:1px solid rgba(24,21,18,.25);
+  border-radius:50%;
+  position:relative;
+}
+
+.stage-collections .mobile-gesture .hand::after{
+  content:"";
+  position:absolute;
+  left:7px;
+  top:9px;
+  width:8px;
+  height:2px;
+  border-radius:2px;
+  background:var(--copper);
+  animation:cue-slide 1.4s var(--ease) infinite;
+}
+
+@keyframes cue-slide{
+  0%,100%{transform:translateX(-3px);opacity:.45}
+  50%{transform:translateX(4px);opacity:1}
+}
+
+@media (min-width: 821px){
+  .stage-collections .stage{margin-top:54px}
+  .stage-collections .scene-label{top:-68px}
+  .stage-collections .scene-label .num{font-size:38px}
+}
+
+@media (max-width: 820px){
+  .stage-collections{
+    padding-top:30px;
+    padding-bottom:26px;
+  }
+  .stage-collections .collections-grid{
+    display:block;
+    overflow:hidden;
+  }
+  .stage-collections .editorial{
+    padding:0 30px;
+  }
+  .stage-collections .editorial h2{
+    font-size:52px;
+    max-width:320px;
+    margin-top:18px;
+  }
+  .stage-collections .intro{
+    max-width:300px;
+    font-size:17px;
+    line-height:1.45;
+  }
+  .stage-collections .turn-cue{display:none}
+  .stage-collections .stage{
+    min-height:500px;
+    margin-top:92px;
+  }
+  .stage-collections .stage::before{
+    top:53%;
+    width:98%;
+    height:38%;
+    filter:blur(16px);
+  }
+  .stage-collections .platform{
+    width:850px;
+    max-width:none;
+    bottom:52px;
+  }
+  .stage-collections .stage::after{
+    width:850px;
+    max-width:none;
+    height:72px;
+    bottom:30px;
+  }
+  .stage-collections .scene{
+    width:264px;
+    bottom:92px;
+  }
+  .stage-collections .scene-label{top:-82px}
+  .stage-collections .scene-label .num{font-size:43px}
+  .stage-collections .scene-label .name{font-size:10px}
+  .stage-collections .stage-indicators{
+    width:calc(100% - 56px);
+    max-width:none;
+    margin-top:-12px;
+  }
+  .stage-collections .stage-indicators button{
+    font-size:25px;
+    padding:18px 6px;
+  }
+  .stage-collections .mobile-gesture{display:flex}
+}
+
+@media (max-width: 380px){
+  .stage-collections .editorial{padding:0 24px}
+  .stage-collections .editorial h2{font-size:50px}
+  .stage-collections .stage{min-height:472px;margin-top:88px}
+  .stage-collections .scene{width:236px;bottom:88px}
+  .stage-collections .platform{width:790px}
+  .stage-collections .stage-indicators{width:calc(100% - 44px)}
+}
+
 /* Sistema visual Maderarte: showroom vivo */
 .hero-actions{
   align-items:center;
@@ -3978,6 +5105,45 @@ h1{
 }
 @media (hover:hover){
   .hero-advisor-link:hover::after{transform:translate(3px,-3px)}
+}
+
+.stage-collections .editorial{
+  max-width:330px;
+}
+.stage-collections .collection-overline{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin:0 0 22px;
+  color:rgba(24,21,18,.62);
+  font-size:.72rem;
+  font-weight:600;
+  letter-spacing:.02em;
+}
+.stage-collections .collection-overline span{
+  color:var(--orange-hot);
+  font-variant-numeric:tabular-nums;
+}
+.stage-collections .editorial h2{
+  max-width:330px;
+  margin:0 0 24px;
+  font-family:var(--display-sans);
+  font-size:clamp(3.2rem,5.2vw,5.45rem);
+  font-weight:520;
+  line-height:.92;
+  letter-spacing:-.06em;
+}
+.stage-collections .intro{
+  max-width:292px;
+  font-size:1rem;
+  line-height:1.62;
+}
+.stage-collections .turn-cue{
+  margin-top:48px;
+  font-size:.68rem;
+  font-weight:650;
+  letter-spacing:.08em;
+  text-transform:none;
 }
 
 .catalog-section{
@@ -4259,6 +5425,20 @@ h1{
   }
 }
 
+@media (max-width:820px){
+  .stage-collections .editorial{
+    max-width:310px;
+  }
+  .stage-collections .collection-overline{
+    margin-bottom:14px;
+  }
+  .stage-collections .editorial h2{
+    max-width:300px;
+    margin:0 0 18px;
+    font-size:clamp(2.8rem,12vw,3.9rem);
+    line-height:.94;
+  }
+}
 @media (max-width:680px){
   html,
   body{
@@ -4484,27 +5664,24 @@ h1{
   }
 }
 </style>
-<script src="/security-notice.js?v=visita5" defer></script>
-<link rel="stylesheet" href="/assets/catalog-public.css?v=visita5">
-<link rel="stylesheet" href="/assets/maderarte.css?v=visita8">
-<link rel="stylesheet" href="/assets/recorrido.css?v=visita8">
-<script src="/assets/catalog-order.js?v=showroom-2"></script>
+<script src="/security-notice.js?v=20260916" defer></script>
+<link rel="stylesheet" href="/assets/catalog-public.css?v=20261118-cotizar">
+<script src="/assets/catalog-order.js?v=20260918"></script>
 </head>
 <body class="at-hero">
 <div class="site-shell">
   <header class="site-header" id="site-header">
     <a class="brand" href="/" aria-label="Ir al inicio">
-      <img src="/icon-192.png" alt="" width="48" height="48">
-      <span class="brand-text"><span>MADERARTE</span><small>Popayán</small></span>
+      <img src="/logomaderarte2026.png" alt="">
+      <span class="brand-text"><span>MADERARTE</span><small>Muebles &amp; decoración en Popayán</small></span>
     </a>
     <nav class="nav" id="main-nav" aria-label="Navegación principal">
       <a href="/">Inicio</a>
+      <a href="/proceso/">Proceso</a>
       <a href="/catalogo/">Catálogo</a>
-      <a href="/proceso/">Asesoría</a>
       <a href="/historia/">Historia</a>
       <a href="/contacto/">Contacto</a>
     </nav>
-    <a class="header-chat" href="https://wa.me/573117476465" aria-label="WhatsApp de Maderarte" target="_blank" rel="noopener"><i class="mark chat" aria-hidden="true"></i><span>WhatsApp</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menú</button>
   </header>
 
@@ -4512,101 +5689,114 @@ h1{
     <section class="hero" id="inicio">
       <div class="hero-media" aria-hidden="true"></div>
       <div class="hero-content">
-        <div class="cover-intro">
-          <span class="cover-label">Muebles y decoración</span>
-          <h1>Sigue,<br> toma asiento.</h1>
-          <p>Ven sin afán. Te esperamos en nuestra sede principal y en la sede Terraplaza.</p>
-          <div class="cover-links">
-            <a class="cover-catalog" href="/catalogo/">Ver catálogo <i class="mark next" aria-hidden="true"></i></a>
-            <a class="cover-stores" href="/contacto/"><i class="mark pin" aria-hidden="true"></i>Ver sedes</a>
+        <div class="reveal visible">
+          <span class="hero-kicker">Muebles &amp; decoración en Popayán</span>
+          <h1 class="desktop-hero-title">Muebles y decoración en Popayán para casas con carácter.</h1>
+              <p class="mobile-hero-title" aria-hidden="true">Muebles y decoración en Popayán para casas con carácter.</p>
+          <p class="hero-lead">Más de 20 años acompañando hogares en Popayán con muebles, decoración, acabados limpios y asesoría profesional.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="/catalogo/">Explorar catálogo</a>
+            <a class="hero-advisor-link" href="https://wa.me/573117476465?text=Hola,%20MADERARTE.%20Quiero%20agendar%20una%20asesor%C3%ADa%20de%20dise%C3%B1o." target="_blank" rel="noopener">Hablar con un asesor</a>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="tour" id="proceso" aria-label="Nuestro enfoque">
-      <div class="tour-sticky">
-        <div class="tour-content">
-          <h2>Nuestro enfoque</h2>
-          <div class="tour-slides">
-            <article class="tour-slide" id="medidas">
-              <div>
-                <h3>Estudio del espacio</h3>
-                <p>Nos cuentas cómo vives tu casa. Revisamos contigo las medidas y la distribución para darle a cada pieza la proporción justa.</p>
-              </div>
-              <img src="/icons/tape-measure-clean.webp" srcset="/icons/tape-measure-mobile.webp 760w, /icons/tape-measure-clean.webp 1584w" sizes="(max-width:740px) 94vw, 51vw" width="1584" height="675" alt="Cinta métrica extendida" decoding="async">
-            </article>
-            <article class="tour-slide" id="materiales">
-              <div>
-                <h3>Tonos y texturas</h3>
-                <p>Combinamos la veta de la madera con la textura de las telas y elegimos contigo los tonos que complementan tu espacio.</p>
-              </div>
-              <img src="/icons/material-moodboard-clean.webp" srcset="/icons/material-moodboard-mobile.webp 620w, /icons/material-moodboard-clean.webp 883w" sizes="(max-width:740px) 63vw, 38vw" width="883" height="1289" alt="Muestras de tapizado y acabados de madera" decoding="async">
-            </article>
-            <article class="tour-slide" id="diseno">
-              <div>
-                <h3>Nuestra propuesta de diseño</h3>
-                <p>Te mostramos cómo quedarían las piezas en tu casa con los acabados que elegiste. Juntos afinamos el diseño.</p>
-                <a class="tour-chat" href="https://wa.me/573117476465?text=Hola%2C%20Maderarte.%20Me%20gustar%C3%ADa%20recibir%20asesor%C3%ADa%20para%20amoblar%20mi%20casa.%20%C2%BFQu%C3%A9%20fotos%20y%20medidas%20les%20puedo%20compartir%3F" target="_blank" rel="noopener"><i class="mark chat" aria-hidden="true"></i>Hablemos de tu espacio</a>
-              </div>
-              <img src="/icons/design-proposal-clean.webp" srcset="/icons/design-proposal-mobile.webp 700w, /icons/design-proposal-clean.webp 1319w" sizes="(max-width:740px) 86vw, 50vw" width="1319" height="968" alt="Boceto a lápiz con muestras de tela y madera" decoding="async">
-            </article>
-          </div>
-          <nav class="tour-steps" aria-label="Pasos de la asesoría">
-            <button type="button" aria-controls="medidas" aria-pressed="true">Espacio</button>
-            <button type="button" aria-controls="materiales" aria-pressed="false">Materiales</button>
-            <button type="button" aria-controls="diseno" aria-pressed="false">Diseño</button>
-          </nav>
+    <section class="section focus-section" id="proceso" aria-labelledby="adn-title">
+      <div class="focus-wrap">
+        <div class="focus-intro reveal">
+          <span class="section-kicker">Nuestro enfoque</span>
+          <h2 id="adn-title" class="sr-only">Nuestro enfoque Maderarte</h2>
         </div>
+
+        <div class="focus-sequence" aria-label="Enfoque Maderarte">
+          <article class="focus-step focus-step-tape" data-focus-step>
+            <div class="focus-copy reveal">
+              <span class="focus-number">01</span>
+              <h3>Proporción primero</h3>
+              <p>Partimos de cómo vives tu espacio para definir medidas y proporciones que se sientan naturales.</p>
+            </div>
+            <div class="focus-visual focus-tape" aria-hidden="true">
+              <div class="focus-tape-clip">
+                <img src="/icons/tape-measure-clean.webp" srcset="/icons/tape-measure-mobile.webp 760w, /icons/tape-measure-clean.webp 1584w" sizes="(max-width:700px) 348px, 58vw" alt="" loading="eager" decoding="async" fetchpriority="high">
+              </div>
+            </div>
+          </article>
+
+          <article class="focus-step focus-step-mood" data-focus-step>
+            <div class="focus-copy reveal">
+              <span class="focus-number">02</span>
+              <h3>Textura con criterio</h3>
+              <p>Elegimos contigo telas, maderas y acabados para que cada pieza converse con tu casa.</p>
+            </div>
+            <div class="focus-visual focus-mood" aria-hidden="true">
+              <img class="focus-photo focus-photo-mood" src="/icons/material-moodboard-clean.webp" srcset="/icons/material-moodboard-mobile.webp 620w, /icons/material-moodboard-clean.webp 883w" sizes="(max-width:700px) 278px, 42vw" alt="" loading="eager" decoding="async" fetchpriority="high">
+            </div>
+          </article>
+
+          <article class="focus-step focus-step-proposal" data-focus-step>
+            <div class="focus-copy reveal">
+              <span class="focus-number">03</span>
+              <h3>Asesoría boutique</h3>
+              <p>Te acompañamos desde la primera idea hasta la entrega, con calma y sin presión.</p>
+            </div>
+            <div class="focus-visual focus-advisory" aria-hidden="true">
+              <img class="focus-photo focus-photo-proposal" src="/icons/design-proposal-clean.webp" srcset="/icons/design-proposal-mobile.webp 700w, /icons/design-proposal-clean.webp 1319w" sizes="(max-width:700px) 318px, 45vw" alt="" loading="eager" decoding="async" fetchpriority="high">
+            </div>
+          </article>
+        </div>
+
+        <div class="focus-closing reveal" aria-hidden="true"></div>
       </div>
     </section>
 
-    <section class="showroom" id="colecciones" aria-label="Colecciones de muebles">
-      <div class="showroom-inner">
-        <div class="room-heading">
-          <div class="room-text" aria-live="polite" aria-atomic="true">
-            <h2>Comedores</h2>
+    <section class="stage-collections section" id="colecciones" aria-labelledby="collections-title">
+      <div class="collections-grid">
+        <div class="editorial reveal">
+          <p class="collection-overline"><span>01—05</span> Catálogo</p>
+          <h2 id="collections-title">Elige dónde empieza tu casa.</h2>
+           <p class="intro">Selecciona un ambiente y descubre las piezas que elegimos para vivirlo mejor.</p>
+          <div class="turn-cue">
+             <span>Explorar ambientes</span>
+            <button class="turn-button" type="button" data-stage-next aria-label="Siguiente colección">→</button>
           </div>
-          <a class="room-link" href="/catalogo/comedores/" aria-label="Ver colección Comedores">Ver colección<i class="mark next" aria-hidden="true"></i></a>
         </div>
-        <div class="turntable" role="group" aria-label="Ruleta de ambientes">
-          <div class="stage" data-stage-wheel>
-            <img class="platform" src="/icons/collections/stage-assets/platform-alpha.png" alt="" width="1884" height="326" decoding="async" draggable="false">
+
+        <div class="stage-wrap reveal">
+          <div class="stage" data-stage-wheel aria-label="Selector de ambientes Maderarte">
+            <img class="platform" src="/icons/collections/stage-assets/platform-alpha.png" alt="" aria-hidden="true" loading="eager" decoding="async">
+            <div class="swipe-rail" data-stage-swipe-rail aria-hidden="true">
+              <div class="swipe-track" data-stage-swipe-track></div>
+            </div>
           </div>
-          <div class="wheel-controls">
-            <button type="button" class="turn-button" data-stage-prev aria-label="Colección anterior"><i class="mark next" aria-hidden="true"></i></button>
-            <div class="stage-indicators" data-stage-indicators role="group" aria-label="Elegir colección"></div>
-            <button type="button" class="turn-button" data-stage-next aria-label="Siguiente colección"><i class="mark next" aria-hidden="true"></i></button>
-          </div>
+          <div class="stage-indicators" data-stage-indicators role="tablist" aria-label="Categorías de colección"></div>
+          <div class="mobile-gesture" aria-hidden="true"><span class="hand"></span><span>Desliza o gira para explorar</span></div>
         </div>
       </div>
     </section>
-
     <section class="catalog-section section" id="catalogo" aria-label="Catálogo Maderarte">
       <div id="catalog-route-intro" class="catalog-route-intro" hidden></div>
-      <div class="catalog-toolbar">
-        <div class="catalog-mode" id="catalog-mode">Asesoría por WhatsApp</div>
+      <div class="catalog-toolbar reveal">
+        <div class="catalog-mode" id="catalog-mode">Te atiende una persona de nuestro equipo</div>
         <div class="catalog-share">
           <a class="catalog-chip active" href="/catalogo/" data-catalog-filter="todos">Todo</a>
           <a class="catalog-chip" href="/catalogo/salas/" data-catalog-filter="salas">Salas</a>
           <a class="catalog-chip" href="/catalogo/comedores/" data-catalog-filter="comedores">Comedores</a>
           <a class="catalog-chip" href="/catalogo/alcobas/" data-catalog-filter="alcobas">Alcobas</a>
-          <a class="catalog-chip" href="/catalogo/sofa-camas/" data-catalog-filter="sofacamas">Sofás cama</a>
+          <a class="catalog-chip" href="/catalogo/sofa-camas/" data-catalog-filter="sofacamas">Sofá camas</a>
           <a class="catalog-chip" href="/catalogo/junior/" data-catalog-filter="junior">Junior</a>
-          <button class="catalog-chip" type="button" data-catalog-filter="favoritos"><svg class="heart-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"/></svg>Favoritos<span class="saved-count" hidden></span></button>
+          <button class="catalog-chip" type="button" data-catalog-filter="favoritos">Favoritos</button>
         </div>
       </div>
       <div class="junior-subcategories" id="junior-subcategories" hidden>
         <div class="junior-subcategory-intro">
-          <strong>Muebles infantiles</strong>
-             <span>¿Cuna o cama cuna?</span>
+          <strong>Líneas Junior disponibles</strong>
+             <span>Elige la etapa que quieres acompañar.</span>
         </div>
         <div class="junior-subcategory-list" id="junior-subcategory-list" role="group" aria-label="Subcategorías Junior"></div>
       </div>
-      <p class="favorite-notice" role="status" hidden></p>
-      <div class="catalog-grid" id="catalog-grid" aria-live="polite"></div>
-      <button class="all-models" type="button" hidden></button>
-      <div class="catalog-empty" id="catalog-empty">Esta colección aún no está en el catálogo.</div>
+      <div class="catalog-grid reveal" id="catalog-grid" aria-live="polite"></div>
+       <div class="catalog-empty" id="catalog-empty">Muy pronto encontrarás nuevas piezas en esta categoría.</div>
     </section>
 
     <div class="catalog-modal" id="catalog-modal" role="dialog" aria-modal="true" aria-labelledby="catalog-dialog-title" aria-hidden="true">
@@ -4621,42 +5811,44 @@ h1{
           <div class="dialog-mobile-topbar" aria-label="Acciones del producto">
             <button class="dialog-back" type="button" id="catalog-mobile-back" aria-label="Volver al catálogo"><span>Volver</span></button>
             <div class="dialog-mobile-actions">
-              <button class="dialog-mobile-favorite" type="button" id="dialog-mobile-favorite" aria-label="Guardar en favoritos" aria-pressed="false"><svg class="heart-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"/></svg></button>
-              <button class="dialog-mobile-share" type="button" id="dialog-mobile-share" aria-label="Compartir producto"><svg class="share-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 14.5V2.9M7.6 7.5 12 3l4.4 4.5M5 11.5H4.5v9h15v-9H19"/></svg></button>
+              <button class="dialog-mobile-favorite" type="button" id="dialog-mobile-favorite" aria-label="Guardar en favoritos"></button>
+              <button class="dialog-mobile-share" type="button" id="dialog-mobile-share" aria-label="Compartir producto"></button>
               <a class="dialog-quote" id="dialog-mobile-quote" data-product-whatsapp href="https://wa.me/573117476465" target="_blank" rel="noopener" aria-label="Cotizar por WhatsApp">
                 <svg class="dialog-whatsapp-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
                 <span>Cotizar</span>
               </a>
             </div>
           </div>
-          <div class="dialog-details" tabindex="0" role="region" aria-labelledby="catalog-dialog-title">
-            <small id="dialog-category">Catálogo</small>
-            <h3 id="catalog-dialog-title"></h3>
-            <p id="dialog-description"></p>
-            <div class="dialog-price" id="dialog-price"></div>
-            <div class="dialog-options" id="dialog-options"></div>
-            <div class="dialog-materials" id="dialog-materials"></div>
-          </div>
+          <small id="dialog-category">Catálogo</small>
+          <h3 id="catalog-dialog-title"></h3>
+          <p id="dialog-description"></p>
+          <div class="dialog-price" id="dialog-price"></div>
+          <div class="dialog-options" id="dialog-options"></div>
+          <div class="dialog-materials" id="dialog-materials"></div>
           <div class="dialog-actions" aria-label="Acciones del producto">
-            <button class="btn btn-light dialog-favorite dialog-action-control" type="button" id="dialog-favorite" aria-pressed="false" aria-label="Guardar en favoritos" title="Guardar en favoritos">
+            <button class="btn btn-light dialog-favorite dialog-action-control" type="button" id="dialog-favorite" aria-label="Guardar en favoritos" title="Guardar en favoritos">
               <span class="dialog-action-label">Guardar</span>
-              <svg class="heart-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"/></svg>
+              <svg class="dialog-action-glyph" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"/>
+              </svg>
             </button>
             <button class="btn btn-light dialog-share dialog-action-control" type="button" id="dialog-copy-link" aria-label="Compartir producto" title="Compartir producto">
               <span class="dialog-action-label">Compartir</span>
-              <svg class="share-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 14.5V2.9M7.6 7.5 12 3l4.4 4.5M5 11.5H4.5v9h15v-9H19"/></svg>
+              <svg class="dialog-action-glyph" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 13v7h14v-7"/>
+              </svg>
             </button>
             <a class="dialog-quote" id="dialog-quote" data-product-whatsapp href="https://wa.me/573117476465" target="_blank" rel="noopener" aria-label="Cotizar por WhatsApp">
               <svg class="dialog-whatsapp-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
               <span>Cotizar</span>
             </a>
           </div>
-          <div class="dialog-maker-mark" aria-label="Maderarte, muebles y decoración">
+          <div class="dialog-maker-mark" aria-label="Maderarte, muebles y decoración en Popayán">
             <div class="dialog-maker-signature">
               <img src="/logomaderarte2026.png" alt="" aria-hidden="true">
               <div class="dialog-maker-copy">
                 <strong>MADERARTE</strong>
-                <span>Muebles y decoración</span>
+                <span>Muebles &amp; decoración · Popayán</span>
               </div>
             </div>
           </div>
@@ -4677,92 +5869,62 @@ h1{
         <div class="story-layout">
           <div class="reveal">
             <span class="hero-kicker">Nuestra historia</span>
-            <h2>Lo que ella vio primero</h2>
-            <p>Hace más de 25 años, Maderarte cabía en una pequeña vitrina. La mujer que abrió sus puertas, madre y líder visionaria, ya soñaba con lo que hoy puedes recorrer en nuestras dos sedes.</p>
-            <p>Entre estas dos fotos hay años de trabajo. Están las manos de quienes cortaron la madera, cosieron los tapizados y llevaron los muebles hasta la puerta de cada casa.</p>
-            <p>Y del otro lado de esa puerta, las familias que confiaron en nosotros. Gracias por hacernos un lugar en su hogar.</p>
-            <div class="history-cue"><span>Desliza para ver el cambio</span></div>
+            <h2>De pequeña exhibición a showroom boutique.</h2>
+             <p>Hace más de 20 años abrimos una pequeña exhibición en Popayán con una convicción: cada casa merece muebles elegidos con atención y pensados para su manera de vivir.</p>
+             <p>Hoy esa misma cercanía continúa en nuestros showrooms, con mobiliario, decoración y acompañamiento profesional en un solo lugar.</p>
+            <div class="history-cue"><span>Desliza para ver la evolución</span></div>
           </div>
           <div class="history-compare reveal" data-history-compare style="--history-pos:50%">
-            <span class="history-tag before">Antes</span>
+            <span class="history-tag before">Origen</span>
             <span class="history-tag after">Hoy</span>
             <img class="history-before" src="/images/history/maderarte-origen.webp" alt="Primera exhibición de Maderarte en Popayán" loading="lazy" decoding="async">
             <div class="history-after-wrap">
-              <img class="history-after" src="/images/history/maderarte-hoy.webp" alt="Tienda de Maderarte en la actualidad" loading="lazy" decoding="async">
+              <img class="history-after" src="/images/history/maderarte-hoy.webp" alt="Showroom actual de Maderarte en Popayán" loading="lazy" decoding="async">
             </div>
             <div class="history-handle" aria-hidden="true"><span>‹ ›</span></div>
-            <input class="history-range" type="range" min="0" max="100" value="50" aria-label="Comparar la primera exhibición con la tienda actual">
+            <input class="history-range" type="range" min="0" max="100" value="50" aria-label="Comparar origen y showroom actual de Maderarte">
           </div>
         </div>
         <div class="metrics reveal" aria-label="Cifras Maderarte">
-          <div class="metric"><strong class="counter" data-count="25" data-suffix="+">25+</strong><span>Años de historia</span></div>
-          <div class="metric"><strong class="counter" data-count="1800" data-suffix="+">1.800+</strong><span>Clientes</span></div>
-          <div class="metric"><strong class="counter" data-count="2">2</strong><span>Sedes</span></div>
+          <div class="metric"><strong class="counter" data-count="25" data-suffix="+">25+</strong><span>Años en el mercado</span></div>
+          <div class="metric"><strong class="counter" data-count="1800" data-suffix="+">1.800+</strong><span>Clientes acompañados</span></div>
+          <div class="metric"><strong class="counter" data-count="2">2</strong><span>Sedes en Popayán</span></div>
           <div class="metric"><strong class="counter" data-count="1">1</strong><span>Fábrica principal en Bogotá</span></div>
+        </div>
+        <div class="history-timeline reveal" aria-label="Línea de evolución Maderarte">
+          <span class="is-active">Origen</span>
+          <span>Crecimiento</span>
+          <span>Evolución</span>
         </div>
       </div>
     </section>
 
-    <section id="resenas" data-reviews-url="" aria-labelledby="reviews-title" aria-roledescription="carrusel">
-      <div class="reviews-inner reveal">
-        <h2 class="room-kicker" id="reviews-title">Reseñas de Google</h2>
-        <div class="reviews-track" id="client-reviews" role="group" aria-label="Opiniones de clientes">
-          <figure>
-            <span class="review-stars" role="img" aria-label="5 de 5 estrellas">★★★★★</span>
-            <blockquote>“Siempre fueron muy amables, atentos y dispuestos a ayudarme durante todo el proceso.”</blockquote>
-            <figcaption>Nnicol Katerine Ruiz Mosquera</figcaption>
-          </figure>
-          <figure>
-            <span class="review-stars" role="img" aria-label="5 de 5 estrellas">★★★★★</span>
-            <blockquote>“Muy innovadores en sus diseños, la sección infantil es espectacular…”</blockquote>
-            <figcaption>Valeria Galvis Zapata</figcaption>
-          </figure>
-          <figure>
-            <span class="review-stars" role="img" aria-label="4 de 5 estrellas">★★★★<span>☆</span></span>
-            <blockquote>“Diseños exclusivos, excelente atención”</blockquote>
-            <figcaption>Jairo Andres Arias Ojeda</figcaption>
-          </figure>
-          <figure>
-            <span class="review-stars" role="img" aria-label="5 de 5 estrellas">★★★★★</span>
-            <blockquote>“…tienen la decoración más hermosa para el hogar, siempre encuentro innovación, excelente servicio y buenos precios…”</blockquote>
-            <figcaption>Natalia Garcia Londoño</figcaption>
-          </figure>
-          <figure>
-            <span class="review-stars" role="img" aria-label="5 de 5 estrellas">★★★★★</span>
-            <blockquote>“Excelente servicio, son muy atentos y abiertos a las solicitudes de los clientes.”</blockquote>
-            <figcaption>Felipe Gonzalez</figcaption>
-          </figure>
-          <figure>
-            <span class="review-stars" role="img" aria-label="5 de 5 estrellas">★★★★★</span>
-            <blockquote>“Gran variedad, buenos precios y súper confiables”</blockquote>
-            <figcaption>Karla Delgado</figcaption>
-          </figure>
-          <figure>
-            <span class="review-stars" role="img" aria-label="5 de 5 estrellas">★★★★★</span>
-            <blockquote>“Su atención al público es muy buena.”</blockquote>
-            <figcaption>Carlos Rebolledo</figcaption>
-          </figure>
-          <figure>
-            <span class="review-stars" role="img" aria-label="5 de 5 estrellas">★★★★★</span>
-            <blockquote>“…tienen una exhibición espectacular…”</blockquote>
-            <figcaption>Daniela Campo</figcaption>
-          </figure>
-          <figure>
-            <span class="review-stars" role="img" aria-label="5 de 5 estrellas">★★★★★</span>
-            <blockquote>“Me encanta tienen los mejores diseños en muebles para el hogar y buenos precios.”</blockquote>
-            <figcaption>Natalia Mogollón</figcaption>
-          </figure>
+    <section class="section" id="garantia" aria-labelledby="warranty-title">
+      <div class="section-head reveal">
+        <div>
+          <span class="section-kicker">Garantía</span>
+          <h2 id="warranty-title">Respaldo que se queda en casa.</h2>
         </div>
-        <div class="review-actions">
-          <button type="button" class="turn-button" data-review-prev aria-label="Reseña anterior"><i class="mark next" aria-hidden="true"></i></button>
-          <span class="review-position" aria-atomic="true">1 de 9</span>
-          <button type="button" class="turn-button" data-review-next aria-label="Siguiente reseña"><i class="mark next" aria-hidden="true"></i></button>
-          <button type="button" class="review-play" aria-label="Pausar reseñas" aria-controls="client-reviews">
-            <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14"/><circle class="time-left" cx="16" cy="16" r="14" pathLength="1"/></svg>
-          </button>
-        </div>
-        <div class="reviews-credit">
-          <a href="https://www.google.com/maps/place/Maderarte+Popay%C3%A1n/@2.4507886,-76.6068408,17z/data=!4m8!3m7!1s0x8e300312a8bc4425:0x9a7ab75aa74cb86c!8m2!3d2.4507886!4d-76.6068408!9m1!1b1!16s%2Fg%2F11f08jr49z?hl=es" target="_blank" rel="noopener">Leer todas las reseñas en Google Maps <i class="mark arrow" aria-hidden="true"></i></a>
+         <p>Antes de entregar revisamos la pieza contigo y te explicamos cómo cuidarla. Si después surge una duda, sigues hablando con nuestro equipo en Popayán: la garantía es acompañamiento, no letra pequeña.</p>
+      </div>
+      <div class="warranty-layout">
+        <aside class="warranty-seal reveal">
+          <img src="/icons/maderarte-warranty.svg" alt="">
+           <strong>Estamos contigo antes, durante y después de la entrega.</strong>
+        </aside>
+        <div class="warranty-list reveal">
+          <article class="warranty-item">
+            <b>01</b>
+             <div><h3>Estructura revisada</h3><p>Comprobamos estabilidad, uniones y acabados para que recibas una pieza lista para disfrutarla desde el primer día.</p></div>
+          </article>
+          <article class="warranty-item">
+            <b>02</b>
+             <div><h3>Cuidado explicado</h3><p>Te mostramos cómo cuidar textiles, madera, mecanismos y superficies según el uso real de tu casa.</p></div>
+          </article>
+          <article class="warranty-item">
+            <b>03</b>
+             <div><h3>Equipo local</h3><p>Si necesitas ayuda, vuelves a hablar con personas que conocen tu compra y están cerca para orientarte.</p></div>
+          </article>
         </div>
       </div>
     </section>
@@ -4771,40 +5933,30 @@ h1{
       <div class="section">
         <div class="contact-panel reveal">
           <div>
-            <span class="room-kicker">Contacto</span>
-            <h2>Nuestras sedes</h2>
-            <p>Si quieres ver un mueble en particular, envíanos el nombre o una foto. Te confirmamos si está en exhibición y en qué sede.</p>
+            <span class="section-kicker">Contacto</span>
+            <h2>Tu espacio empieza con una conversación.</h2>
+            <p>Escríbenos con confianza. Una persona de nuestro equipo te escucha, revisa contigo las medidas y te ayuda a encontrar una opción que se sienta bien en tu casa. Puedes visitarnos en cualquiera de nuestros showrooms de Popayán o continuar por WhatsApp, siempre con la misma atención cercana.</p>
           </div>
           <div class="contact-card">
-            <a class="btn btn-primary" href="https://wa.me/573117476465?text=Hola,%20Maderarte.%20Me%20gustar%C3%ADa%20saber%20en%20qu%C3%A9%20sede%20puedo%20ver%20este%20modelo." target="_blank" rel="noopener"><i class="mark chat" aria-hidden="true"></i>WhatsApp</a>
-            <a class="btn" href="https://instagram.com/maderartepopayan" target="_blank" rel="noopener">Instagram<i class="mark arrow" aria-hidden="true"></i></a>
+             <strong>Hablemos de tu espacio.</strong>
+            <a class="btn btn-primary" href="https://wa.me/573117476465?text=Hola,%20MADERARTE.%20Quiero%20recibir%20asesor%C3%ADa%20para%20mis%20muebles." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+            <a class="btn" href="https://instagram.com/maderartepopayan" target="_blank" rel="noopener">Instagram</a>
           </div>
         </div>
         <div class="locations">
           <article class="location reveal">
             <h3>Sede principal</h3>
-            <p>Transversal 9 # 6N-26, frente al Éxito de la Panamericana.</p>
-            <dl>
-              <div><dt>Lunes a sábado</dt><dd>9:00 a. m. – 6:00 p. m.</dd></div>
-            </dl>
-            <p class="office-note">Jornada continua</p>
-            <div class="office-numbers">
-              <a class="office-number" href="https://wa.me/573117476465" target="_blank" rel="noopener">WhatsApp 311 747 6465</a>
-              <a class="office-number" href="tel:+573006478590">Tel. 300 647 8590</a>
-            </div>
-            <a class="office-map" href="https://www.google.com/maps/search/?api=1&amp;query=Maderarte+Popay%C3%A1n&amp;query_place_id=ChIJJUS8qBIDMI4RbLhMp1q3epo" aria-label="Cómo llegar a la sede principal" target="_blank" rel="noopener"><i class="mark pin" aria-hidden="true"></i>Cómo llegar<i class="mark arrow" aria-hidden="true"></i></a>
+            <p><strong>Ubicación:</strong> Transversal 9 # 6N-26, frente al Éxito Panamericana.</p>
+             <p><strong>Horario:</strong> Lunes a sábado · 9:00 a.m.–6:00 p.m. · jornada continua.</p>
+            <p><strong>Líneas:</strong> 300 647 8590 · WhatsApp 311 747 6465</p>
+             <a href="https://www.google.com/maps/search/?api=1&amp;query=Transversal+9+%236N-26+Popay%C3%A1n" target="_blank" rel="noopener">Cómo llegar a la sede principal</a>
           </article>
           <article class="location reveal">
-            <h3>Sede Terraplaza</h3>
-            <p>Centro Comercial Terraplaza, local 113.</p>
-            <dl>
-              <div><dt>Lunes a sábado</dt><dd>10:00 a. m. – 8:00 p. m.</dd></div>
-              <div><dt>Domingos y festivos</dt><dd>11:00 a. m. – 8:00 p. m.</dd></div>
-            </dl>
-            <div class="office-numbers">
-              <a class="office-number" href="https://wa.me/573117476465" target="_blank" rel="noopener">WhatsApp 311 747 6465</a>
-            </div>
-            <a class="office-map" href="https://www.google.com/maps/search/?api=1&amp;query=Maderarte+Terraplaza+local+113+Popay%C3%A1n" aria-label="Cómo llegar a la sede Terraplaza" target="_blank" rel="noopener"><i class="mark pin" aria-hidden="true"></i>Cómo llegar<i class="mark arrow" aria-hidden="true"></i></a>
+            <h3>Sede norte</h3>
+            <p><strong>Ubicación:</strong> Centro Comercial Terraplaza, local 113.</p>
+             <p><strong>Horario:</strong> Lunes a sábado · 10:00 a.m.–8:00 p.m. · domingos y festivos · 11:00 a.m.–8:00 p.m.</p>
+            <p><strong>Línea:</strong> WhatsApp 311 747 6465</p>
+             <a href="https://www.google.com/maps/search/?api=1&amp;query=Maderarte+Terraplaza+local+113+Popay%C3%A1n" target="_blank" rel="noopener">Cómo llegar a Maderarte Terraplaza</a>
           </article>
         </div>
       </div>
@@ -4814,7 +5966,7 @@ h1{
   <footer class="footer">
     <div class="footer-inner">
       <div class="footer-brand"><img src="/logomaderarte2026.png" alt=""><span>MADERARTE</span></div>
-      <span class="footer-slogan">Muebles y decoración en Popayán <span class="footer-signature"><span class="footer-separator">· </span>atención cercana, siempre</span></span>
+       <span>Muebles y decoración en Popayán · atención cercana, siempre</span>
       <a class="footer-admin" href="/admin.html" aria-label="Administrar el catálogo de Maderarte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14v3"/></svg><span>ADMIN</span></a>
     </div>
   </footer>
@@ -4834,19 +5986,14 @@ h1{
     <p id="product-share-feedback" role="status" aria-live="polite"></p>
   </dialog>
 
-<script src="/assets/favoritos.js?v=visita5"></script>
-<script src="/assets/recorrido.js?v=visita8"></script>
 <script>
 const header = document.getElementById("site-header");
 const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = [...document.querySelectorAll(".nav a")];
-const hero = document.getElementById("inicio");
-const currentPath = location.pathname.replace(/index\.html$/, "");
-const navCurrent = currentPath.startsWith("/catalogo/") || currentPath.startsWith("/colecciones/") ? "/catalogo/" : hero ? "/" : currentPath;
-navLinks.find(link => link.pathname === navCurrent)?.setAttribute("aria-current", "page");
+const sections = [...document.querySelectorAll("main section[id]")];
 
 function syncHeader(){
-  const atHero = !!hero && window.scrollY < 26;
+  const atHero = window.scrollY < Math.max(120, window.innerHeight * .45);
   document.body.classList.toggle("at-hero", atHero);
   header.classList.toggle("is-scrolled", window.scrollY > 24);
 }
@@ -4856,7 +6003,6 @@ syncHeader();
 menuToggle.addEventListener("click", () => {
   const open = document.body.classList.toggle("menu-open");
   menuToggle.setAttribute("aria-expanded", String(open));
-  if(open) navLinks[0]?.focus({preventScroll:true});
 });
 navLinks.forEach(link => link.addEventListener("click", () => {
   document.body.classList.remove("menu-open");
@@ -4868,29 +6014,207 @@ const revealObserver = new IntersectionObserver(entries => {
     if(entry.isIntersecting){
       entry.target.classList.add("visible");
       revealObserver.unobserve(entry.target);
-      if(entry.target.matches(".metrics") && !matchMedia("(prefers-reduced-motion: reduce)").matches){
-        const start = performance.now();
-        const counters = [...entry.target.querySelectorAll("[data-count]")];
-        const formatter = new Intl.NumberFormat("es-CO");
-        function count(now){
-          const t = Math.min(1, Math.max(0,(now-start)/950));
-          counters.forEach(el=>{
-            const value = Math.round(Number(el.dataset.count)*(1-Math.pow(1-t,3)));
-            el.textContent = formatter.format(value) + (el.dataset.suffix || "");
-          });
-          if(t<1) requestAnimationFrame(count);
-        }
-        requestAnimationFrame(count);
-      }
     }
   });
-}, { threshold:0, rootMargin:"0px 0px -6% 0px" });
+}, { threshold:.14 });
 document.querySelectorAll(".reveal").forEach((el, index) => {
+  if(el.closest(".focus-section")) return;
   const siblingRevealIndex = Array.from(el.parentElement?.children || []).filter(child => child.classList?.contains("reveal")).indexOf(el);
   const delayIndex = siblingRevealIndex >= 0 ? siblingRevealIndex : index;
   el.style.setProperty("--reveal-delay", `${Math.min(delayIndex, 5) * 70}ms`);
   revealObserver.observe(el);
 });
+
+const focusSteps = document.querySelectorAll("[data-focus-step]");
+const focusSection = document.querySelector(".focus-section");
+const focusIntro = document.querySelector(".focus-intro");
+const focusClosing = document.querySelector(".focus-closing");
+const focusSequence = document.querySelector(".focus-sequence");
+const focusRevealTargets = [
+  ...(focusIntro ? [focusIntro] : []),
+  ...focusSteps,
+  ...(focusClosing ? [focusClosing] : [])
+];
+const focusImages = focusSection ? focusSection.querySelectorAll("img") : [];
+focusImages.forEach(img => {
+  img.loading = "eager";
+  img.decoding = "async";
+  if("decode" in img){
+    img.decode().catch(() => {});
+  }
+});
+const clamp01 = value => Math.min(1, Math.max(0, value));
+const smoothStep = (edge0, edge1, value) => {
+  const x = clamp01((value - edge0) / (edge1 - edge0));
+  return x * x * (3 - 2 * x);
+};
+const lerp = (start, end, value) => start + (end - start) * value;
+let focusMetrics = [];
+let focusIntroTop = 0;
+let focusClosingTop = 0;
+let focusViewport = 800;
+const getStableViewport = () => {
+  const visualHeight = window.visualViewport?.height;
+  return Math.max(520, visualHeight || window.innerHeight || document.documentElement.clientHeight || 800);
+};
+const getScrollTop = () => window.scrollY || document.documentElement.scrollTop || document.body.scrollTop || 0;
+const getDocumentTop = element => {
+  const scrollTop = getScrollTop();
+  return element.getBoundingClientRect().top + scrollTop;
+};
+function setMotionStyle(element, progress, startY = 32, startScale = .985){
+  if(!element) return;
+  const safe = clamp01(progress);
+  element.style.opacity = safe.toFixed(3);
+  element.style.transform = `translate3d(0, ${lerp(startY, 0, safe).toFixed(2)}px, 0) scale(${lerp(startScale, 1, safe).toFixed(3)})`;
+  element.style.filter = "none";
+}
+function refreshFocusTimeline(){
+  focusViewport = getStableViewport();
+  if(focusIntro) focusIntroTop = getDocumentTop(focusIntro);
+  if(focusClosing) focusClosingTop = getDocumentTop(focusClosing);
+  const sequenceTop = focusSequence ? getDocumentTop(focusSequence) : 0;
+  const isMobileFocus = window.matchMedia("(max-width: 700px)").matches;
+  focusMetrics = [...focusSteps].map(step => {
+    const top = isMobileFocus && focusSequence
+      ? sequenceTop + step.offsetTop
+      : getDocumentTop(step);
+    const height = isMobileFocus
+      ? Math.max(300, step.scrollHeight || 300)
+      : Math.max(380, step.offsetHeight || 420);
+    return {
+      step,
+      top,
+      duration:Math.max(focusViewport * (isMobileFocus ? .58 : .78), height * .72)
+    };
+  });
+}
+function setFocusStepProgress(step, rawProgress){
+  if(!step) return;
+  const progress = clamp01(rawProgress);
+  const textProgress = smoothStep(.08, .44, progress);
+  const assetProgress = smoothStep(.2, .78, progress);
+  const parallax = lerp(18, -12, progress);
+  const softParallax = lerp(12, -8, progress);
+  step.classList.toggle("is-visible", progress > .02);
+  step.style.setProperty("--focus-progress", progress.toFixed(3));
+  step.style.setProperty("--focus-text-opacity", textProgress.toFixed(3));
+  step.style.setProperty("--focus-text-y", `${lerp(34, 0, textProgress).toFixed(2)}px`);
+  step.style.setProperty("--focus-opacity", assetProgress.toFixed(3));
+  step.style.setProperty("--focus-asset-opacity", assetProgress.toFixed(3));
+  step.style.setProperty("--focus-parallax", `${parallax.toFixed(2)}px`);
+  step.style.setProperty("--focus-parallax-soft", `${softParallax.toFixed(2)}px`);
+  step.style.setProperty("--focus-parallax-light", `${(softParallax * .7).toFixed(2)}px`);
+  step.style.setProperty("--focus-photo-y", `${lerp(48, 0, assetProgress).toFixed(2)}px`);
+  step.style.setProperty("--focus-photo-scale", lerp(.935, 1, assetProgress).toFixed(3));
+
+  const textNodes = step.querySelectorAll(".focus-number, .focus-copy h3, .focus-copy p");
+  if(window.matchMedia("(max-width: 700px)").matches){
+    textNodes.forEach(node => {
+      node.style.removeProperty("opacity");
+      node.style.removeProperty("transform");
+    });
+  }else{
+    textNodes.forEach((node, index) => {
+      const itemProgress = smoothStep(.08 + index * .08, .42 + index * .08, progress);
+      node.style.opacity = itemProgress.toFixed(3);
+      node.style.transform = `translate3d(0, ${lerp(34, 0, itemProgress).toFixed(2)}px, 0)`;
+    });
+  }
+
+  if(step.classList.contains("focus-step-tape")){
+    const tapeCut = `${lerp(68, 0, assetProgress).toFixed(2)}%`;
+    const tapeX = `${lerp(76, 0, assetProgress).toFixed(2)}px`;
+    const tapeRotate = `${lerp(-5.5, .8, assetProgress).toFixed(2)}deg`;
+    const tape = step.querySelector(".focus-tape-clip");
+    step.style.setProperty("--tape-cut", tapeCut);
+    step.style.setProperty("--tape-x", tapeX);
+    step.style.setProperty("--tape-rotate", tapeRotate);
+    if(tape){
+      tape.style.opacity = assetProgress.toFixed(3);
+      tape.style.clipPath = `inset(0 0 0 ${tapeCut})`;
+      tape.style.webkitClipPath = `inset(0 0 0 ${tapeCut})`;
+      tape.style.transform = `translate3d(${tapeX}, 0, 0) rotate(${tapeRotate})`;
+    }
+  }else if(step.classList.contains("focus-step-mood")){
+    step.style.setProperty("--focus-photo-rotate", `${lerp(-7.5, -2.5, assetProgress).toFixed(2)}deg`);
+    const photo = step.querySelector(".focus-photo-mood");
+    if(photo){
+      photo.style.opacity = assetProgress.toFixed(3);
+      photo.style.transform = `translate3d(0, ${(lerp(48, 0, assetProgress) + softParallax).toFixed(2)}px, 0) rotate(${lerp(-7.5, -2.5, assetProgress).toFixed(2)}deg) scale(${lerp(.935, 1, assetProgress).toFixed(3)})`;
+    }
+  }else if(step.classList.contains("focus-step-proposal")){
+    step.style.setProperty("--focus-photo-rotate", `${lerp(7.5, 2.5, assetProgress).toFixed(2)}deg`);
+    const photo = step.querySelector(".focus-photo-proposal");
+    if(photo){
+      photo.style.opacity = assetProgress.toFixed(3);
+      photo.style.transform = `translate3d(0, ${(lerp(54, 0, assetProgress) + softParallax * .7).toFixed(2)}px, 0) rotate(${lerp(7.5, 2.5, assetProgress).toFixed(2)}deg) scale(${lerp(.935, 1, assetProgress).toFixed(3)})`;
+    }
+  }
+}
+function setFocusBlockProgress(item, rawProgress){
+  if(!item) return;
+  const progress = smoothStep(.04, .62, clamp01(rawProgress));
+  item.classList.toggle("visible", progress > .02);
+  item.style.setProperty("--focus-block-opacity", progress.toFixed(3));
+  item.style.setProperty("--focus-block-y", `${lerp(34, 0, progress).toFixed(2)}px`);
+  item.style.setProperty("--focus-block-scale", lerp(.985, 1, progress).toFixed(3));
+  setMotionStyle(item, progress, 34, .985);
+}
+function updateFocusTimeline(){
+  if(!focusSection || !focusRevealTargets.length) return;
+  const viewport = focusViewport || getStableViewport();
+  const scrollTop = getScrollTop();
+  if(focusIntro){
+    setFocusBlockProgress(focusIntro, (scrollTop + viewport * .9 - focusIntroTop) / (viewport * .42));
+  }
+  focusMetrics.forEach(metric => {
+    const rawProgress = (scrollTop + viewport * .78 - metric.top) / metric.duration;
+    setFocusStepProgress(metric.step, rawProgress);
+  });
+  if(focusClosing){
+    setFocusBlockProgress(focusClosing, (scrollTop + viewport * .88 - focusClosingTop) / (viewport * .48));
+  }
+}
+if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+  document.documentElement.classList.remove("js-focus-timeline");
+  focusRevealTargets.forEach(item => {
+    item.classList.add("visible");
+    if(item.matches("[data-focus-step]")) item.classList.add("is-visible");
+  });
+}else{
+  let focusTimelineTicking = false;
+  let focusRefreshTimer = 0;
+  const requestFocusTimeline = () => {
+    if(focusTimelineTicking) return;
+    focusTimelineTicking = true;
+    requestAnimationFrame(() => {
+      updateFocusTimeline();
+      focusTimelineTicking = false;
+    });
+  };
+  const requestFocusRefresh = () => {
+    window.clearTimeout(focusRefreshTimer);
+    focusRefreshTimer = window.setTimeout(() => {
+      refreshFocusTimeline();
+      requestFocusTimeline();
+    }, 80);
+  };
+  window.addEventListener("scroll", requestFocusTimeline, { passive:true });
+  window.addEventListener("resize", requestFocusRefresh, { passive:true });
+  window.addEventListener("orientationchange", requestFocusRefresh, { passive:true });
+  window.visualViewport?.addEventListener("resize", requestFocusRefresh, { passive:true });
+  focusImages.forEach(img => img.addEventListener("load", requestFocusRefresh, { once:true }));
+  refreshFocusTimeline();
+  requestAnimationFrame(() => {
+    refreshFocusTimeline();
+    updateFocusTimeline();
+  });
+  window.setTimeout(() => {
+    refreshFocusTimeline();
+    updateFocusTimeline();
+  }, 180);
+}
 
 function initHistoryCompare(){
   document.querySelectorAll("[data-history-compare]").forEach(compare => {
@@ -4980,23 +6304,52 @@ function initHistoryCompare(){
 }
 initHistoryCompare();
 
-function closeMenu(){
-  document.body.classList.remove("menu-open");
-  menuToggle.setAttribute("aria-expanded", "false");
-}
-document.addEventListener("keydown", event => {
-  if(event.key === "Escape" && document.body.classList.contains("menu-open")){
-    closeMenu();
-    menuToggle.focus();
+const navObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      navLinks.forEach(link => link.classList.toggle("active", link.getAttribute("href") === "#" + entry.target.id));
+    }
+  });
+}, { rootMargin:"-45% 0px -45% 0px", threshold:0 });
+sections.forEach(section => navObserver.observe(section));
+
+function animateCounter(el, force = false){
+  if(el.dataset.done && !force) return;
+  el.dataset.done = "true";
+  const target = Number(el.dataset.count || 0);
+  const suffix = el.dataset.suffix || "";
+  const start = performance.now();
+  const duration = 2200;
+  const startValue = target > 10 ? Math.floor(target * .62) : Math.max(1, target - 1);
+  el.textContent = startValue.toLocaleString("es-CO") + suffix;
+  function tick(now){
+    const progress = Math.min(1, (now - start) / duration);
+    const eased = 1 - Math.pow(1 - progress, 3);
+    el.textContent = Math.round(startValue + ((target - startValue) * eased)).toLocaleString("es-CO") + suffix;
+    if(progress < 1) requestAnimationFrame(tick);
   }
-});
-document.addEventListener("click", event => {
-  if(!header.contains(event.target)) closeMenu();
-});
-header.addEventListener("focusout", event => {
-  if(event.relatedTarget && !header.contains(event.relatedTarget)) closeMenu();
-});
-matchMedia("(max-width: 920px)").addEventListener("change", closeMenu);
+  requestAnimationFrame(tick);
+}
+const counterObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting) animateCounter(entry.target);
+  });
+}, { threshold:.04, rootMargin:"0px 0px 18% 0px" });
+document.querySelectorAll(".counter").forEach(counter => counterObserver.observe(counter));
+function checkCounters(){
+  const story = document.getElementById("historia");
+  const storyRect = story ? story.getBoundingClientRect() : null;
+  const storyActive = storyRect && storyRect.top < window.innerHeight * .9 && storyRect.bottom > window.innerHeight * .08;
+  document.querySelectorAll(".counter").forEach(counter => {
+    const rect = counter.getBoundingClientRect();
+    if(storyActive || (rect.top < window.innerHeight * .98 && rect.bottom > 0)) animateCounter(counter);
+  });
+}
+window.addEventListener("scroll", checkCounters, { passive:true });
+window.addEventListener("load", checkCounters);
+setTimeout(checkCounters, 500);
+const counterWarmup = setInterval(checkCounters, 250);
+setTimeout(() => clearInterval(counterWarmup), 5000);
 
 const params = new URLSearchParams(window.location.search);
 if(params.get("admin") === "1"){
@@ -5010,14 +6363,21 @@ const categoryLabels = {
   salas:"Salas",
   comedores:"Comedores",
   alcobas:"Alcobas",
-  sofacamas:"Sofás cama",
+  sofacamas:"Sofá camas",
   junior:"Junior"
 };
+const categoryDescriptionFallbacks = {
+  salas:"Te ayudamos a definir composición, tapizado y acabados para que la sala se sienta natural en tu espacio.",
+  comedores:"Revisamos contigo capacidad, materiales y acabados para encontrar una mesa que acompañe tu manera de reunirte.",
+  alcobas:"Elegimos contigo la medida, los complementos y los acabados para crear un descanso realmente tuyo.",
+  sofacamas:"Ajustamos medida, tapizado y funcionalidad para que una misma pieza responda bien a distintos momentos.",
+  junior:"Te acompañamos a elegir una configuración segura, funcional y pensada para cada etapa."
+};
 const certificateLabels = {
-  mascotas:"Apto para mascotas",
+  mascotas:"Pet friendly",
   antifluido:"Antifluido",
   modular:"Modular",
-  madera:"Madera"
+  madera:"Madera cálida"
 };
 const juniorSubcategoryLabels = {
   cama_cunas:"Cama cunas",
@@ -5032,12 +6392,11 @@ let catalogProducts = [];
 let activeCatalogFilter = "todos";
 let activeJuniorSubcategory = "";
 let activeDialogProduct = null;
-let productReturnUrl = "";
 let activeDialogImages = [];
 let activeDialogImageIndex = 0;
 let activeVariantLabel = "";
 let activeVariantPrice = 0;
-const favorites = MaderarteFavorites.createFavorites();
+let favoriteProducts = JSON.parse(localStorage.getItem("maderarte_favs") || "[]").map(String);
 const lightboxGesture = {
   scale: 1,
   x: 0,
@@ -5058,7 +6417,13 @@ const lightboxGesture = {
 };
 let dialogTouchStart = 0;
 
-const materialLabels = CatalogOrder.materialLabels;
+const materialLabels = {
+  estructura:"Estructura",
+  madera:"Madera",
+  tela:"Tela / Tapizado",
+  espuma:"Espuma",
+  pintura:"Pintura / Acabado"
+};
 
 const materialIcons = {
   estructura:"/icons/maderarte-material-structure.svg",
@@ -5067,6 +6432,10 @@ const materialIcons = {
   espuma:"/icons/maderarte-material-foam.svg",
   pintura:"/icons/maderarte-material-finish.svg"
 };
+
+const collectionOrder = ["salas", "comedores", "alcobas", "sofacamas", "junior"];
+let activeCollection = "salas";
+let collectionTouchStart = 0;
 
 function formatCOP(value){
   const number = Number(value || 0);
@@ -5115,14 +6484,9 @@ function escapeHTML(value){
   }[char]));
 }
 
-function productSummary(product){
-  const description = productDescription(product);
-  const sentence = description.match(/^.*?[.!?](?=\s|$)/)?.[0] || description;
-  return sentence.length <= 140 ? sentence : "";
-}
-
 function productDescription(product){
-  return String(product?.descripcion || "").trim();
+  const description = String(product?.descripcion || "").trim();
+  return description || categoryDescriptionFallbacks[product?.categoria] || "Cuéntanos cómo es tu espacio y te ayudamos a revisar si esta pieza encaja en medidas, uso y estilo.";
 }
 
 function cleanPathname(){
@@ -5213,6 +6577,7 @@ function readableValue(value){
 }
 
 function productMaterials(product){
+  const data = product.materialesData || {};
   const dims = [];
   if(product.ancho) dims.push(`Ancho: ${escapeHTML(product.ancho)} cm`);
   if(product.alto) dims.push(`Alto: ${escapeHTML(product.alto)} cm`);
@@ -5220,7 +6585,9 @@ function productMaterials(product){
   const measures = dims.length
     ? `<div class="detail-block"><div class="lbl">Medidas</div><div class="val">${dims.join(" · ")}</div></div>`
     : "";
-  const materials = CatalogOrder.materialEntries(product)
+  const materials = Object.entries(data)
+    .map(([key, value]) => [key, readableValue(value)])
+    .filter(([, value]) => value)
     .map(([key, value]) => `
       <div class="mat-item">
         <span class="mat-ic" aria-hidden="true"><img src="${escapeHTML(materialIcons[key] || materialIcons.estructura)}" alt=""></span>
@@ -5254,7 +6621,7 @@ function productVariantOptions(product){
       ["6 puestos", v.p6],
       ["8 puestos", v.p8]
     ].filter(([, price]) => price);
-    if(options.length) return `<div class="detail-block"><div class="lbl">Número de puestos</div><p class="variant-hint">Elige una opción para ver el precio.</p><div class="size-options">${options.map(([label, price]) => `<button class="size-btn" type="button" data-variant-label="${escapeHTML(label)}" data-variant-price="${price}"><span>${escapeHTML(label)}</span><small>${formatCOP(price)}</small></button>`).join("")}</div></div>`;
+    if(options.length) return `<div class="detail-block"><div class="lbl">Elige tu presentación</div><p class="variant-hint">Selecciona el formato que quieres consultar y el valor de referencia se actualiza al instante.</p><div class="size-options">${options.map(([label, price]) => `<button class="size-btn" type="button" data-variant-label="${escapeHTML(label)}" data-variant-price="${price}"><span>${escapeHTML(label)}</span><small>${formatCOP(price)}</small></button>`).join("")}</div></div>`;
   }
   if(product.categoria === "alcobas" && product.variantesAlcoba){
     const v = product.variantesAlcoba;
@@ -5263,7 +6630,7 @@ function productVariantOptions(product){
       ["1.60 m", v.a160],
       ["2.00 x 2.00 m", v.a200]
     ].filter(([, price]) => price);
-    if(options.length) return `<div class="detail-block"><div class="lbl">Medida de la cama</div><p class="variant-hint">Elige una opción para ver el precio.</p><div class="size-options">${options.map(([label, price]) => `<button class="size-btn" type="button" data-variant-label="${escapeHTML(label)}" data-variant-price="${price}"><span>${escapeHTML(label)}</span><small>${formatCOP(price)}</small></button>`).join("")}</div></div>`;
+    if(options.length) return `<div class="detail-block"><div class="lbl">Elige tu presentación</div><p class="variant-hint">Selecciona el formato que quieres consultar y el valor de referencia se actualiza al instante.</p><div class="size-options">${options.map(([label, price]) => `<button class="size-btn" type="button" data-variant-label="${escapeHTML(label)}" data-variant-price="${price}"><span>${escapeHTML(label)}</span><small>${formatCOP(price)}</small></button>`).join("")}</div></div>`;
   }
   return "";
 }
@@ -5275,7 +6642,7 @@ function productBadges(product){
     .map(cert => readableValue(cert))
     .map(cert => certificateLabels[cert] || cert)
     .filter(Boolean);
-  const estructura = CatalogOrder.materialEntries(product).find(([key])=>key==="estructura")?.[1];
+  const estructura = readableValue(product.materialesData?.estructura);
   if(estructura) base.unshift(estructura);
   return base.slice(0, 3);
 }
@@ -5290,11 +6657,12 @@ function productCategoryLabel(product){
 }
 
 function whatsappLink(product, includeVariant = true){
+  const category = productCategoryLabel(product);
   const variantLine = includeVariant && showPrices && activeVariantLabel ? `\nTamaño elegido: ${activeVariantLabel}` : "";
   const priceValue = includeVariant ? (activeVariantPrice || product.precio) : product.precio;
   const priceLine = showPrices && priceValue ? `\nPrecio de referencia: ${formatCOP(priceValue)}` : "";
   const productUrl = productShareUrl(product);
-  const message = `Hola, Maderarte. Quisiera cotizar este modelo.\n\n${product.nombre}${variantLine}${priceLine}\n${productUrl.toString()}`;
+  const message = `Hola, quiero cotizar esta pieza de Maderarte:\n\n${product.nombre}\nCategoría: ${category}${variantLine}${priceLine}\n\nEnlace: ${productUrl.toString()}`;
   return "https://wa.me/573117476465?text=" + encodeURIComponent(message);
 }
 
@@ -5355,13 +6723,9 @@ function renderJuniorSubcategories(){
 
 function filteredProducts(){
   if(activeCatalogFilter === "favoritos"){
-    return catalogProducts.filter(product => favorites.has(product.id));
+    return catalogProducts.filter(product => favoriteProducts.includes(String(product.id)));
   }
   if(activeCatalogFilter === "todos") return catalogProducts;
-  // La sala multifuncional es también sofá cama. Su ficha y su URL son únicas.
-  if(activeCatalogFilter === "sofacamas"){
-    return catalogProducts.filter(p => p.categoria === "sofacamas" || String(p.id) === "1780676468332");
-  }
   if(activeCatalogFilter === "junior" && activeJuniorSubcategory){
     return catalogProducts.filter(product => (
       product.categoria === "junior"
@@ -5372,24 +6736,7 @@ function filteredProducts(){
   return catalogProducts.filter(product => product.categoria === activeCatalogFilter);
 }
 
-let cardObserver;
-let fullSelection = false;
-const allModels = document.querySelector(".all-models");
-allModels?.addEventListener("click",()=>{
-  fullSelection = true;
-  renderCatalog();
-  const first = document.querySelector(".catalog-grid");
-  first.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"instant":"smooth"});
-  first.querySelector(".product-card")?.focus({preventScroll:true});
-});
-function openingSelection(products){
-  // Una muestra de cada ambiente, sin mezclar el orden del catálogo completo.
-  const examples = ["1791412977426","1781644856902","1780678901311","1781980321806","1780676468332","1781199219192"];
-  const items = examples.map(id => products.find(item => String(item.id)===id)).filter(Boolean);
-  return [...new Set([...items,...products])].slice(0,6);
-}
 function renderCatalog(){
-  cardObserver?.disconnect();
   const grid = document.getElementById("catalog-grid");
   const empty = document.getElementById("catalog-empty");
   if(document.body.dataset.seoRoute === "product"){
@@ -5400,103 +6747,161 @@ function renderCatalog(){
     if(empty) empty.hidden = true;
     return;
   }
-  updateFavoritesCount();
-  const products = filteredProducts();
+  const list = filteredProducts();
   if(!grid || !empty) return;
-  const preview = hero && activeCatalogFilter === "todos" && products.length>6 && !fullSelection && !showPrices && location.hash !== "#catalogo" && !productIdFromLocation();
-  const list = preview ? openingSelection(products) : products;
-  allModels.hidden = !preview;
-  if(preview) allModels.textContent = "Ver los " + products.length + " diseños";
   empty.classList.toggle("visible", list.length === 0);
-  if(!list.length){
-    if(activeCatalogFilter === "favoritos"){
-      empty.textContent = "Toca el corazón de un mueble para guardarlo aquí.";
-    }else{
-      const request = encodeURIComponent("Hola, quisiera consultar la disponibilidad de " + (categoryLabels[activeCatalogFilter] || "muebles") + ".");
-      empty.innerHTML = 'Esta colección aún no está en el catálogo. <a href="https://wa.me/573117476465?text=' + request + '" target="_blank" rel="noopener">Consultar disponibilidad por WhatsApp</a>';
-    }
-  }
-  const groupedView = !preview && (activeCatalogFilter === "todos" || activeCatalogFilter === "favoritos");
+  const groupedView = activeCatalogFilter === "todos" || activeCatalogFilter === "favoritos";
   const categoryCounts = new Map(CatalogOrder.groups(list).map(group => [group.key, group.products.length]));
   grid.innerHTML = list.map((product, index) => {
     const images = Array.isArray(product.imagenes) ? product.imagenes : [];
     const img = normalizeImage(images[0]);
     const fallback = fallbackImage(product.categoria);
-    const name = CatalogOrder.displayName(product);
-    const saved = favorites.has(product.id);
-    const summary = showPrices ? "" : productSummary(product);
+    const category = productCategoryLabel(product);
     const badges = productBadges(product).slice(0, 2).map(label => `<span class="product-pill">${escapeHTML(label)}</span>`).join("");
+    const saved = favoriteProducts.includes(String(product.id));
     const minPrice = startingPrice(product);
     const price = showPrices && minPrice
       ? `<div class="product-price"><span>Desde</span><strong>${formatCOP(minPrice)}</strong></div>`
-      : "";
+       : `<div class="product-price"><span>Hecho para tu espacio</span><strong>Ver detalles</strong></div>`;
     const beginsCategory = groupedView && (index === 0 || list[index - 1].categoria !== product.categoria);
     const groupCount = categoryCounts.get(product.categoria) || 0;
     const groupHeading = beginsCategory ? `<div class="catalog-group-heading"><h3>${escapeHTML(CatalogOrder.label(product.categoria))}</h3><span>${groupCount} ${groupCount === 1 ? "diseño" : "diseños"}</span></div>` : "";
     return `${groupHeading}
-      <article class="design">
-      <a class="product-card" href="${escapeHTML(productPublicPath(product))}" aria-label="Ver ${escapeHTML(name)}" data-product-id="${product.id}" style="--product-index:${index % 9}">
+      <a class="product-card" href="${escapeHTML(productPublicPath(product))}" aria-label="Ver ${escapeHTML(product.nombre)}" data-product-id="${product.id}" style="--product-index:${index % 9}">
         <div class="product-media">
-          <img src="${escapeHTML(img)}" alt="${escapeHTML(name)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${escapeHTML(fallback)}';">
-          <span class="product-count">${images.length || 1} ${images.length > 1 ? "fotos" : "foto"}</span>
+          <img src="${escapeHTML(img)}" alt="${escapeHTML(product.nombre)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${escapeHTML(fallback)}';">
+          <span class="product-fav ${saved ? "saved" : ""}" aria-hidden="true">${saved ? "♥" : "♡"}</span>
+          <span class="product-count">${images.length || 1} fotos</span>
         </div>
         <div class="product-body">
-          <h3>${escapeHTML(name)}<i class="mark arrow" aria-hidden="true"></i></h3>
-          ${summary ? `<p>${escapeHTML(summary)}</p>` : `<div class="product-meta">${badges}</div>`}
+          <div class="product-eyebrow">${escapeHTML(category)}</div>
+          <h3>${escapeHTML(product.nombre)}</h3>
+          <p>${escapeHTML(productDescription(product))}</p>
+          <div class="product-meta">${badges}</div>
           ${price}
         </div>
-      </a>
-      <button type="button" class="save-design" aria-pressed="${saved}" aria-label="${escapeHTML(favoriteLabel(name, saved))}" data-save="${product.id}">
-        <svg class="heart-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"/></svg>
-      </button>
-      </article>`;
+      </a>`;
   }).join("");
   grid.classList.add("visible");
-  cardObserver = Showroom.revealProducts(grid);
-  grid.querySelectorAll("[data-save]").forEach(btn=>btn.addEventListener("click",()=>toggleProductFavorite(btn.dataset.save)));
   grid.querySelectorAll(".product-card").forEach(card => {
     card.addEventListener("click", event => {
-      if(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       openProduct(card.dataset.productId);
     });
   });
 }
 
-function applyFilter(filter){
-  activeCatalogFilter = filter;
-  const title = document.querySelector("#catalog-route-intro h1");
-  if(title && document.body.dataset.seoRoute !== "product"){
-    const intro = document.querySelector("#catalog-route-intro p");
-    title.dataset.original ??= title.textContent;
-    title.textContent = filter === "favoritos" ? "Mis favoritos" : title.dataset.original;
-    if(intro){
-      intro.dataset.original ??= intro.textContent;
-      intro.textContent = filter === "favoritos" ? "Tu selección se guarda en este navegador." : intro.dataset.original;
-    }
-  }
-  document.querySelectorAll("[data-catalog-filter]").forEach(item => {
-    const selected = item.dataset.catalogFilter === filter;
-    item.classList.toggle("active", selected);
-    if(item.tagName === "BUTTON") item.setAttribute("aria-pressed", String(selected));
-    else if(selected) item.setAttribute("aria-current", "true");
-    else item.removeAttribute("aria-current");
-  });
+function collectionSlotFor(category){
+  const activeIndex = collectionOrder.indexOf(activeCollection);
+  const itemIndex = collectionOrder.indexOf(category);
+  const diff = (itemIndex - activeIndex + collectionOrder.length) % collectionOrder.length;
+  return {
+    0:"center",
+    1:"right-near",
+    2:"right-far",
+    3:"left-far",
+    4:"left-near"
+  }[diff] || "right-far";
 }
 
-function setCatalogFilter(filter){
-  if(filter === activeCatalogFilter) return;
-  applyFilter(filter);
+function updateCollectionStage(category = activeCollection){
+  if(!collectionOrder.includes(category)) return;
+  activeCollection = category;
+  document.querySelectorAll("[data-collection-choice]").forEach(item => {
+    const itemCategory = item.dataset.collectionChoice;
+    const active = itemCategory === activeCollection;
+    item.classList.toggle("active", active);
+    if(item.classList.contains("ambient-item")){
+      item.dataset.slot = collectionSlotFor(itemCategory);
+      item.setAttribute("aria-pressed", active ? "true" : "false");
+    }
+    if(item.classList.contains("collection-dot")){
+      item.classList.toggle("active", active);
+    }
+  });
+  updateCollectionPreview();
+}
+
+function updateCollectionPreview(){
+  const strip = document.getElementById("collection-preview-strip");
+  if(!strip) return;
+  const list = catalogProducts.filter(product => product.categoria === activeCollection);
+  const source = list.length ? list : [{ categoria:activeCollection, imagenes:[fallbackImage(activeCollection)] }];
+  const thumbs = source.slice(0, 4).map(product => {
+    const images = Array.isArray(product.imagenes) ? product.imagenes : [];
+    const src = normalizeImage(images[0] || fallbackImage(activeCollection));
+    const label = product.nombre || categoryLabels[activeCollection] || "Colección";
+    return `<span class="collection-preview-thumb"><img src="${escapeHTML(src)}" alt="${escapeHTML(label)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${escapeHTML(fallbackImage(activeCollection))}';"></span>`;
+  }).join("");
+  const count = list.length || source.length;
+  const countLabel = count > 1 ? `+${count}<br>productos` : "Ver<br>selección";
+  strip.innerHTML = `${thumbs}<span class="collection-preview-more">${countLabel}</span>`;
+}
+
+function setCatalogFilter(filter, options = {}){
+  activeCatalogFilter = filter || "todos";
+  document.querySelectorAll("[data-catalog-filter]").forEach(item => {
+    item.classList.toggle("active", item.dataset.catalogFilter === activeCatalogFilter);
+  });
+  if(collectionOrder.includes(activeCatalogFilter)){
+    updateCollectionStage(activeCatalogFilter);
+  }else{
+    updateCollectionPreview();
+  }
   renderJuniorSubcategories();
   renderCatalog();
+  if(options.scroll){
+    document.getElementById("catalogo")?.scrollIntoView({ behavior:"smooth", block:"start" });
+    cleanSectionUrl("catalogo", { keepPrices: showPrices });
+  }
+}
+
+function selectCollection(category, options = {}){
+  if(!collectionOrder.includes(category)) return;
+  updateCollectionStage(category);
+  setCatalogFilter(category, { scroll: !!options.scroll });
+}
+
+function initCollectionSelector(){
+  updateCollectionStage(activeCollection);
+  document.querySelectorAll("[data-collection-choice]").forEach(item => {
+    item.addEventListener("click", () => selectCollection(item.dataset.collectionChoice));
+  });
+  document.querySelector(".collection-next")?.addEventListener("click", () => {
+    const nextIndex = (collectionOrder.indexOf(activeCollection) + 1) % collectionOrder.length;
+    selectCollection(collectionOrder[nextIndex]);
+  });
+  const stage = document.getElementById("collection-stage");
+  stage?.addEventListener("touchstart", event => {
+    collectionTouchStart = event.changedTouches[0]?.clientX || 0;
+  }, { passive:true });
+  stage?.addEventListener("touchend", event => {
+    const end = event.changedTouches[0]?.clientX || 0;
+    const delta = end - collectionTouchStart;
+    if(Math.abs(delta) < 42) return;
+    const direction = delta > 0 ? -1 : 1;
+    const nextIndex = (collectionOrder.indexOf(activeCollection) + direction + collectionOrder.length) % collectionOrder.length;
+    selectCollection(collectionOrder[nextIndex]);
+  }, { passive:true });
 }
 
 function setCatalogMode(){
   const mode = document.getElementById("catalog-mode");
   if(!mode) return;
   mode.classList.toggle("private", showPrices);
-  mode.hidden = !showPrices;
-  mode.textContent = showPrices ? "Precios de referencia" : "";
+  const hour = Number(new Intl.DateTimeFormat("en-US", {
+    timeZone:"America/Bogota",
+    hour:"2-digit",
+    hour12:false
+  }).format(new Date()));
+  const online = hour >= 8 && hour < 19;
+  mode.classList.toggle("online", online);
+  mode.classList.toggle("offline", !online);
+  mode.textContent = showPrices
+     ? "Catálogo para asesoría · precios de referencia"
+     : online
+       ? "Hay una persona disponible para ayudarte · 8 a.m. a 7 p.m."
+       : "Déjanos tu mensaje · te respondemos desde las 8 a.m.";
 }
 
 function setDialogImage(src, index){
@@ -5507,25 +6912,12 @@ function setDialogImage(src, index){
       image.onerror = null;
       image.src = fallbackImage(activeDialogProduct?.categoria);
     };
-    const nextImage = normalizeImage(src);
-    if(image.dataset.full && image.dataset.full !== nextImage && image.animate && !matchMedia("(prefers-reduced-motion: reduce)").matches){
-      image.getAnimations().forEach(anim=>anim.cancel());
-      image.animate([{opacity:.55, transform:"scale(1.018)"},{opacity:1, transform:"scale(1)"}],{duration:360,easing:"cubic-bezier(.18,.7,.22,1)"});
-    }
-    image.src = nextImage;
-    image.dataset.full = nextImage;
+    image.src = normalizeImage(src);
+    image.dataset.full = normalizeImage(src);
   }
   document.querySelectorAll(".dialog-gallery button, .dialog-gallery-mobile button").forEach((button) => {
     const imageIndex = Number(button.dataset.imageIndex || 0);
     button.classList.toggle("active", imageIndex === index);
-    button.setAttribute("aria-pressed",String(imageIndex===index));
-    if(imageIndex===index && button.offsetWidth){
-      const rail = button.parentElement;
-      const delta = button.getBoundingClientRect().left - rail.getBoundingClientRect().left;
-      if(delta<0 || delta+button.offsetWidth>rail.clientWidth){
-        rail.scrollBy({left:delta+(button.offsetWidth-rail.clientWidth)/2,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant":"smooth"});
-      }
-    }
   });
 }
 
@@ -5533,29 +6925,23 @@ function openProduct(id){
   const product = catalogProducts.find(item => String(item.id) === String(id));
   if(!product) return;
   activeDialogProduct = product;
-  productReturnUrl = location.href;
   activeVariantLabel = "";
   activeVariantPrice = 0;
   const modal = document.getElementById("catalog-modal");
   const images = (Array.isArray(product.imagenes) && product.imagenes.length ? product.imagenes : ["Sala.png"]).map(normalizeImage);
   activeDialogImages = images;
-  document.getElementById("dialog-image").alt = product.nombre;
-  document.getElementById("catalog-dialog-title").textContent = CatalogOrder.displayName(product) || "Producto Maderarte";
+  document.getElementById("catalog-dialog-title").textContent = product.nombre || "Producto Maderarte";
   document.getElementById("dialog-category").textContent = productCategoryLabel(product);
-  const description = document.getElementById("dialog-description");
-  description.textContent = productDescription(product);
-  description.hidden = !description.textContent;
+  document.getElementById("dialog-description").textContent = productDescription(product);
   const minPrice = startingPrice(product);
-  const priceBox = document.getElementById("dialog-price");
-  priceBox.hidden = !(showPrices && minPrice);
-  priceBox.innerHTML = showPrices && minPrice
-     ? pricePanel("Valor de referencia desde", formatCOP(minPrice), "El precio final depende de las medidas y los acabados que elijas.")
-     : "";
+  document.getElementById("dialog-price").innerHTML = showPrices && minPrice
+     ? pricePanel("Valor de referencia desde", formatCOP(minPrice), "Confirmamos contigo medida, tela y acabado antes de definir el valor final.")
+     : pricePanel("Hecho para tu espacio", "Lo configuramos contigo", "Revisamos medidas, tela y acabado contigo antes de cotizar.");
   const options = productVariantOptions(product);
   const optionsBox = document.getElementById("dialog-options");
   optionsBox.innerHTML = options;
   optionsBox.classList.toggle("visible", !!options);
-  document.getElementById("dialog-materials").innerHTML = productMaterials(product);
+  document.getElementById("dialog-materials").innerHTML = productMaterials(product) || "<span>Te ayudamos a revisar materiales, medidas y acabados según tu espacio.</span>";
   syncWhatsAppButtons(product);
   updateFavoriteButton();
   const galleryMarkup = images.map((src, index) => `
@@ -5578,23 +6964,15 @@ function openProduct(id){
   setDialogImage(images[0], 0);
   document.querySelector("#dialog-options .size-btn")?.click();
   modal.classList.add("open");
-  document.documentElement.classList.add("product-open");
-  modal.querySelector(".dialog-details").scrollTop = 0;
-  modal.querySelectorAll(".dialog-gallery, .dialog-gallery-mobile").forEach(rail=>rail.scrollLeft=0);
   modal.setAttribute("aria-hidden", "false");
   document.body.style.overflow = "hidden";
-  const back = document.getElementById("catalog-mobile-back");
-  if(!document.getElementById("maderarte-security-notice")?.open){
-    (back.offsetWidth ? back : document.getElementById("catalog-close")).focus({preventScroll:true});
-  }
   history.replaceState(null, "", productShareUrl(product));
 }
 
 function closeProduct(){
   const modal = document.getElementById("catalog-modal");
-  if(!modal || !modal.classList.contains("open")) return;
+  if(!modal) return;
   modal.classList.remove("open");
-  document.documentElement.classList.remove("product-open");
   modal.setAttribute("aria-hidden", "true");
   document.body.style.overflow = "";
   if(document.body.dataset.seoRoute === "product"){
@@ -5603,13 +6981,7 @@ function closeProduct(){
     window.location.assign(catalogUrl.toString());
     return;
   }
-  if(new URL(productReturnUrl).searchParams.has("producto")){
-    cleanSectionUrl("catalogo", {keepPrices:showPrices});
-  }else{
-    history.replaceState(null, "", productReturnUrl);
-  }
-  const card = document.querySelector('[data-product-id="' + activeDialogProduct.id + '"]');
-  (card || document.querySelector("[data-catalog-filter].active"))?.focus({preventScroll:true});
+  cleanSectionUrl("catalogo", { keepPrices: showPrices });
 }
 
 function selectVariant(label, price, button){
@@ -5618,8 +6990,7 @@ function selectVariant(label, price, button){
   document.querySelectorAll("#dialog-options .size-btn").forEach(item => item.classList.toggle("active", item === button));
   const priceBox = document.getElementById("dialog-price");
   if(priceBox && activeVariantPrice){
-    priceBox.hidden = false;
-     priceBox.innerHTML = pricePanel(activeVariantLabel || "Presentación elegida", formatCOP(activeVariantPrice), "El precio final depende de los materiales y acabados que elijas.");
+     priceBox.innerHTML = pricePanel(activeVariantLabel || "Presentación elegida", formatCOP(activeVariantPrice), "Confirmamos contigo materiales y acabado antes de definir el valor final.");
   }
   if(activeDialogProduct){
     syncWhatsAppButtons(activeDialogProduct);
@@ -5628,14 +6999,12 @@ function selectVariant(label, price, button){
 
 function updateFavoriteButton(){
   if(!activeDialogProduct) return;
-  const saved = favorites.has(activeDialogProduct.id);
+  const saved = favoriteProducts.includes(String(activeDialogProduct.id));
   ["dialog-favorite", "dialog-mobile-favorite"].forEach((id) => {
     const button = document.getElementById(id);
     if(!button) return;
     button.classList.toggle("saved", saved);
-    button.setAttribute("aria-pressed",String(saved));
-    button.title = saved ? "Quitar de favoritos" : "Guardar en favoritos";
-    button.setAttribute("aria-label",button.title);
+    button.setAttribute("aria-label", saved ? "Producto guardado en favoritos" : "Guardar en favoritos");
     const label = button.querySelector("span");
     if(label) label.textContent = saved ? "Guardado" : "Guardar";
   });
@@ -5646,43 +7015,16 @@ function toggleFavorite(){
   toggleProductFavorite(activeDialogProduct.id);
 }
 
-function favoriteLabel(name, saved){
-  return saved ? "Quitar " + name + " de favoritos" : "Guardar " + name + " en favoritos";
-}
-
-function updateFavoritesCount(){
-  const count = document.querySelector(".saved-count");
-  if(!count) return;
-  const total = catalogProducts.filter(product=>favorites.has(product.id)).length;
-  count.hidden = total===0;
-  count.textContent = total ? String(total) : "";
-  const notice = document.querySelector(".favorite-notice");
-  if(notice && !favorites.persistent && total>0){
-    notice.textContent = "Este navegador solo permite guardar favoritos mientras la página esté abierta.";
-    notice.hidden = false;
-  }else if(notice) notice.hidden = true;
-}
-
 function toggleProductFavorite(productId){
   const id = String(productId);
-  const saved = favorites.toggle(id);
-  updateFavoritesCount();
-  if(activeDialogProduct && String(activeDialogProduct.id)===id) updateFavoriteButton();
-  const save = document.querySelector('[data-save="' + id + '"]');
-  if(save){
-    const product = catalogProducts.find(p=>String(p.id)===id);
-    save.setAttribute("aria-pressed",String(saved));
-    save.setAttribute("aria-label",favoriteLabel(CatalogOrder.displayName(product),saved));
+  favoriteProducts = favoriteProducts.includes(id)
+    ? favoriteProducts.filter(item => item !== id)
+    : [...favoriteProducts, id];
+  localStorage.setItem("maderarte_favs", JSON.stringify(favoriteProducts));
+  if(activeDialogProduct && String(activeDialogProduct.id) === id){
+    updateFavoriteButton();
   }
-  if(activeCatalogFilter==="favoritos"){
-    const focused = save && document.activeElement===save;
-    const index = [...document.querySelectorAll("[data-save]")].indexOf(save);
-    renderCatalog();
-    if(focused){
-      const remaining = document.querySelectorAll("[data-save]");
-      (remaining[Math.min(index,remaining.length-1)] || document.querySelector('[data-catalog-filter="favoritos"]')).focus({preventScroll:true});
-    }
-  }
+  renderCatalog();
 }
 
 function updateLightboxImage(){
@@ -5910,7 +7252,7 @@ function openProductShareOptions(product, button){
   const dialog = document.getElementById("product-share-dialog");
   const url = productShareUrl(product).toString();
   shareReturnFocus = button || document.activeElement;
-  document.getElementById("product-share-name").textContent = CatalogOrder.displayName(product) || "Producto Maderarte";
+  document.getElementById("product-share-name").textContent = product.nombre || "Producto Maderarte";
   document.getElementById("product-share-url").value = url;
   document.getElementById("product-share-copy").textContent = "Copiar enlace";
   document.getElementById("product-share-feedback").textContent = "";
@@ -5982,20 +7324,272 @@ function shareActiveProduct(event){
   return shareProduct(activeDialogProduct, event.currentTarget);
 }
 
-async function initCatalog(){
+function initStageCollections(){
+  const root = document.querySelector(".stage-collections");
+  if(!root || root.dataset.ready === "true") return;
+  root.dataset.ready = "true";
 
-  applyFilter(catalogFilterFromPath() || "todos");
-  setCatalogMode();
-  const wheel = Showroom.initTour({hero, header, navLinks, category:activeCatalogFilter === "todos" ? "comedores" : activeCatalogFilter, onSelect:setCatalogFilter});
-  document.querySelectorAll("[data-catalog-filter]").forEach(item => {
-    if(showPrices && item.tagName==="A") item.search = new URLSearchParams({precios:PRICE_ACCESS_KEY});
-    item.addEventListener("click", event => {
-      if(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      if(!wheel && item.tagName==="A") return;
+  const stageItems = [
+    { id:"salas", number:"01", name:"Salas", image:"/icons/collections/stage-assets/salas-arch-v3.png" },
+    { id:"comedores", number:"02", name:"Comedores", image:"/icons/collections/stage-assets/comedores-arch-v3.png" },
+    { id:"alcobas", number:"03", name:"Alcobas", image:"/icons/collections/stage-assets/alcobas-arch-v3.png" },
+    { id:"sofacamas", number:"04", name:"Sofá camas", image:"/icons/collections/stage-assets/sofacamas-arch-v3.png" },
+    { id:"junior", number:"05", name:"Junior", image:"/icons/collections/stage-assets/junior-arch-v3.png" }
+  ];
+
+  const stage = root.querySelector("[data-stage-wheel]");
+  const swipeRail = root.querySelector("[data-stage-swipe-rail]");
+  const swipeTrack = root.querySelector("[data-stage-swipe-track]");
+  const indicators = root.querySelector("[data-stage-indicators]");
+  const nextButton = root.querySelector("[data-stage-next]");
+  const platform = root.querySelector(".platform");
+  if(!stage || !swipeRail || !swipeTrack || !indicators || !platform) return;
+
+  const mediaMobile = window.matchMedia("(max-width: 820px)");
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const total = stageItems.length;
+  stageItems.forEach(item => {
+    const img = new Image();
+    img.src = item.image;
+  });
+  let active = Math.max(0, stageItems.findIndex(item => item.id === activeCatalogFilter));
+  if(active < 0) active = 0;
+  let wheelProgress = active;
+  let startX = 0;
+  let startScrollLeft = 0;
+  let isDragging = false;
+  let dragDistance = 0;
+  let scrollFrame = 0;
+  let scrollIdleTimer = 0;
+  let scrollStartIndex = active;
+
+  const mod = (value, base) => ((value % base) + base) % base;
+  const normalizeIndex = (index) => mod(Math.round(index), total);
+  const signedDiff = (index, progress) => {
+    let diff = index - progress;
+    diff = mod(diff + total / 2, total) - total / 2;
+    return diff;
+  };
+
+  function wheelMetrics(){
+    return mediaMobile.matches
+      ? { radiusX: 300, radiusY: 66, dragFactor: 92, depthZ: 205 }
+      : { radiusX: 470, radiusY: 76, dragFactor: 230, depthZ: 230 };
+  }
+
+  function railStep(){
+    return Math.max(1, swipeRail.clientWidth);
+  }
+
+  function scrollRailTo(index, behavior = "smooth"){
+    swipeRail.scrollTo({
+      left: normalizeIndex(index) * railStep(),
+      behavior: reducedMotion.matches ? "auto" : behavior
+    });
+  }
+
+  function syncCatalog(){
+    const item = stageItems[active];
+    if(item && activeCatalogFilter !== item.id){
+      setCatalogFilter(item.id);
+    }
+  }
+
+  function renderWheel(){
+    const metrics = wheelMetrics();
+    root.querySelectorAll(".scene").forEach((scene, index) => {
+      const diff = signedDiff(index, wheelProgress);
+      const angle = diff * (Math.PI * 2 / total);
+      const depth = Math.cos(angle);
+      const side = Math.sin(angle);
+      const focus = Math.max(0, (depth + 1) / 2);
+      const isFront = Math.abs(diff) < .38;
+      const x = side * metrics.radiusX;
+      const y = (1 - depth) * metrics.radiusY - 10 + Math.abs(side) * 8;
+      const z = (depth - 1) * metrics.depthZ;
+      const scale = .34 + focus * .74;
+      const opacity = focus < .18 ? 0 : Math.max(0, .04 + focus * .9);
+      const rotateY = -side * 54;
+      const brightness = .58 + focus * .52;
+      const saturate = .46 + focus * .66;
+      const shadow = .008 + focus * .035;
+      const layer = isFront ? 96 : Math.round(18 + focus * 42);
+
+      scene.style.setProperty("--tx", `${x.toFixed(2)}px`);
+      scene.style.setProperty("--ty", `${y.toFixed(2)}px`);
+      scene.style.setProperty("--tz", `${z.toFixed(2)}px`);
+      scene.style.setProperty("--scale", scale.toFixed(3));
+      scene.style.setProperty("--ry", `${rotateY.toFixed(2)}deg`);
+      scene.style.setProperty("--o", opacity.toFixed(3));
+      scene.style.setProperty("--blur", "0px");
+      scene.style.setProperty("--bright", brightness.toFixed(3));
+      scene.style.setProperty("--sat", saturate.toFixed(3));
+      scene.style.setProperty("--shadow", shadow.toFixed(3));
+      scene.style.setProperty("--z", layer);
+      scene.style.pointerEvents = focus > .35 ? "auto" : "none";
+      scene.classList.toggle("is-active", isFront);
+      scene.toggleAttribute("aria-current", index === active);
+    });
+
+    const platformScale = .985 + Math.cos(wheelProgress * (Math.PI * 2 / total)) * .012;
+    const platformBright = .985 + Math.cos(wheelProgress * (Math.PI * 2 / total)) * .018;
+    platform.style.setProperty("--platform-scale", platformScale.toFixed(3));
+    platform.style.setProperty("--platform-bright", platformBright.toFixed(3));
+
+    [...indicators.children].forEach((dot, index) => {
+      dot.classList.toggle("active", index === active);
+      dot.setAttribute("aria-selected", index === active ? "true" : "false");
+    });
+  }
+
+  function setStageActive(index, options = {}){
+    active = normalizeIndex(index);
+    const behavior = options.behavior || "smooth";
+    const shouldSyncScroll = options.syncScroll !== false;
+    const shouldRenderNow = !shouldSyncScroll || behavior === "auto" || reducedMotion.matches;
+    if(shouldRenderNow){
+      wheelProgress = active;
+      renderWheel();
+    }
+    if(shouldSyncScroll) scrollRailTo(active, behavior);
+    if(options.syncCatalog !== false) syncCatalog();
+  }
+
+  function syncFromRail(){
+    scrollFrame = 0;
+    const progress = swipeRail.scrollLeft / railStep();
+    wheelProgress = Math.max(0, Math.min(total - 1, progress));
+    const next = normalizeIndex(wheelProgress);
+    if(next !== active){
+      active = next;
+    }
+    renderWheel();
+  }
+
+  function handleRailScroll(){
+    if(!stage.classList.contains("is-dragging")){
+      scrollStartIndex = active;
+    }
+    stage.classList.add("is-dragging");
+    clearTimeout(scrollIdleTimer);
+    scrollIdleTimer = setTimeout(() => {
+      const delta = wheelProgress - scrollStartIndex;
+      const threshold = mediaMobile.matches ? .22 : .34;
+      const settled = Math.abs(delta) > threshold
+        ? scrollStartIndex + Math.sign(delta)
+        : Math.round(wheelProgress);
+      stage.classList.remove("is-dragging");
+      setStageActive(settled, { behavior:"smooth" });
+    }, 130);
+
+    if(!scrollFrame) scrollFrame = requestAnimationFrame(syncFromRail);
+  }
+
+  stageItems.forEach((item, index) => {
+    const stop = document.createElement("span");
+    stop.className = "swipe-stop";
+    stop.setAttribute("aria-hidden", "true");
+    swipeTrack.appendChild(stop);
+
+    const button = document.createElement("button");
+    button.className = "scene";
+    button.type = "button";
+    button.dataset.index = index;
+    button.setAttribute("aria-label", `Ver ${item.name}`);
+    button.innerHTML = `
+      <span class="scene-label">
+        <span class="num">${item.number}</span>
+        <span class="name">${item.name}</span>
+        <span class="line"></span>
+      </span>
+      <img src="${item.image}" alt="${item.name}" draggable="false" loading="eager" decoding="async">
+    `;
+    button.addEventListener("click", () => {
+      if(dragDistance > 8) return;
+      setStageActive(index);
+    });
+    button.querySelector("img").addEventListener("load", renderWheel, { once:true });
+    stage.appendChild(button);
+
+    const dot = document.createElement("button");
+    dot.type = "button";
+    dot.setAttribute("role", "tab");
+    dot.setAttribute("aria-label", item.name);
+    dot.textContent = item.number;
+    dot.addEventListener("click", () => setStageActive(index));
+    indicators.appendChild(dot);
+  });
+
+  nextButton?.addEventListener("click", () => setStageActive(active + 1));
+  swipeRail.addEventListener("scroll", handleRailScroll, { passive:true });
+  swipeRail.addEventListener("pointerdown", event => {
+    if(event.pointerType === "touch") return;
+    isDragging = true;
+    dragDistance = 0;
+    startX = event.clientX;
+    startScrollLeft = swipeRail.scrollLeft;
+    stage.classList.add("is-dragging");
+    swipeRail.setPointerCapture?.(event.pointerId);
+  });
+  swipeRail.addEventListener("pointermove", event => {
+    if(event.pointerType === "touch" || !isDragging) return;
+    event.preventDefault();
+    const delta = event.clientX - startX;
+    dragDistance = Math.max(dragDistance, Math.abs(delta));
+    swipeRail.scrollLeft = startScrollLeft - delta;
+  });
+  function endPointerDrag(event){
+    if(!isDragging || event.pointerType === "touch") return;
+    isDragging = false;
+    stage.classList.remove("is-dragging");
+    swipeRail.releasePointerCapture?.(event.pointerId);
+    setStageActive(Math.round(swipeRail.scrollLeft / railStep()), { behavior:"smooth" });
+  }
+  swipeRail.addEventListener("pointerup", endPointerDrag);
+  swipeRail.addEventListener("pointercancel", endPointerDrag);
+  window.addEventListener("resize", () => {
+    scrollRailTo(active, "auto");
+    renderWheel();
+  });
+  document.querySelectorAll("[data-catalog-filter]").forEach(button => {
+    button.addEventListener("click", event => {
       event.preventDefault();
-      const filter = item.dataset.catalogFilter;
-      wheel?.choose(filter,false);
-      setCatalogFilter(filter);
+      const index = stageItems.findIndex(item => item.id === button.dataset.catalogFilter);
+      if(index >= 0) setStageActive(index, { behavior:"smooth", syncCatalog:false });
+    });
+  });
+
+  renderWheel();
+  scrollRailTo(active, "auto");
+}
+
+async function initCatalog(){
+  const routeFilter = catalogFilterFromPath();
+  if(routeFilter){
+    activeCatalogFilter = routeFilter;
+    activeCollection = routeFilter;
+  }
+  setCatalogMode();
+  initCollectionSelector();
+  initStageCollections();
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    if(link.matches("[data-open-catalog]")) return;
+    link.addEventListener("click", event => {
+      const sectionId = link.getAttribute("href").replace("#", "") || "inicio";
+      const section = document.getElementById(sectionId);
+      if(!section) return;
+      event.preventDefault();
+      if(document.getElementById("catalog-modal")?.classList.contains("open")) closeProduct();
+      document.body.classList.remove("menu-open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      section.scrollIntoView({ behavior:"smooth", block:"start" });
+      cleanSectionUrl(sectionId, { keepPrices: showPrices && sectionId === "catalogo" });
+    });
+  });
+  document.querySelectorAll("[data-catalog-filter]").forEach(button => {
+    button.addEventListener("click", event => {
+      event.preventDefault();
+      setCatalogFilter(button.dataset.catalogFilter);
     });
   });
   document.getElementById("junior-subcategory-list")?.addEventListener("click", event => {
@@ -6004,6 +7598,27 @@ async function initCatalog(){
     activeJuniorSubcategory = button.dataset.juniorSubcategory || "";
     renderJuniorSubcategories();
     renderCatalog();
+  });
+  document.querySelectorAll("[data-open-catalog]").forEach(link => {
+    link.addEventListener("click", event => {
+      event.preventDefault();
+      setCatalogFilter(link.dataset.openCatalog || "todos", { scroll:true });
+    });
+  });
+  document.querySelectorAll("[data-open-catalog-card]").forEach(card => {
+    const openCardCatalog = () => {
+      setCatalogFilter(card.dataset.openCatalogCard || "todos", { scroll:true });
+    };
+    card.addEventListener("click", event => {
+      if(event.target.closest("a")) return;
+      openCardCatalog();
+    });
+    card.addEventListener("keydown", event => {
+      if(event.key === "Enter" || event.key === " "){
+        event.preventDefault();
+        openCardCatalog();
+      }
+    });
   });
   document.getElementById("catalog-close")?.addEventListener("click", closeProduct);
   document.getElementById("catalog-mobile-back")?.addEventListener("click", closeProduct);
@@ -6078,7 +7693,6 @@ async function initCatalog(){
       if(event.key === "ArrowRight") moveLightbox(1);
     }
   });
-  if(!document.getElementById("catalogo")) return;
   try{
     const response = await fetch(catalogFile + "?t=" + Date.now(), { cache:"no-store" });
     catalogProducts = CatalogOrder.sortProducts(response.ok ? await response.json() : []);
@@ -6087,17 +7701,14 @@ async function initCatalog(){
   }
   renderJuniorSubcategories();
   renderCatalog();
-  // El catálogo se carga después del HTML y desplaza el destino de este enlace.
-  if(hero && location.hash==="#resenas"){
-    document.getElementById("resenas")?.scrollIntoView({behavior:"instant",block:"start"});
-  }
+  updateCollectionPreview();
   const productId = productIdFromLocation();
   if(productId){
-    openProduct(productId);
+    setTimeout(() => openProduct(productId), 400);
   }else{
     const sectionId = sectionFromPath();
     const section = document.getElementById(sectionId);
-    if(sectionId !== "inicio" && section && !document.body.dataset.seoRoute){
+    if(sectionId !== "inicio" && section){
       setTimeout(() => section.scrollIntoView({ behavior:"auto", block:"start" }), 80);
     }
   }
@@ -6106,3 +7717,5 @@ initCatalog();
 </script>
 </body>
 </html>
+
+

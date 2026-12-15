@@ -26,31 +26,36 @@ const categories = {
     path: "salas",
     label: "Salas",
     title: "Salas en Popayán | Maderarte",
-    description: "Salas en L, modulares y reclinables de Maderarte. Fotografías, tapizados y acabados de la colección."
+    heading: "Salas en Popayán, pensadas para vivirlas.",
+    description: "Descubre salas, sofás y modulares Maderarte en Popayán. Configura medidas, telas y acabados con asesoría personalizada."
   },
   comedores: {
     path: "comedores",
     label: "Comedores",
     title: "Comedores en Popayán | Maderarte",
-    description: "Comedores Maderarte con mesas redondas, ovaladas y rectangulares. Galería de diseños, materiales y acabados."
+    heading: "Comedores en Popayán para encuentros que se quedan.",
+    description: "Explora comedores, mesas y sillas Maderarte en Popayán, con materiales y acabados elegidos para tu espacio."
   },
   alcobas: {
     path: "alcobas",
     label: "Alcobas",
     title: "Alcobas en Popayán | Maderarte",
-    description: "Alcobas Maderarte con cabeceros de madera y tapizados en buclé o microfibra. Fotografías y acabados de cada diseño."
+    heading: "Alcobas en Popayán para descansar a tu manera.",
+    description: "Conoce alcobas, camas, cabeceros y mesas de noche Maderarte en Popayán, diseñados con asesoría personal."
   },
   sofacamas: {
     path: "sofa-camas",
-    label: "Sofás cama",
-    title: "Sofás cama en Popayán | Maderarte",
-    description: "Sofás cama de Maderarte. Sala multifuncional con estructura en flormorado y tapizado en microfibra o cuero vegano."
+    label: "Sofá camas",
+    title: "Sofá camas en Popayán | Maderarte",
+    heading: "Sofá camas en Popayán para espacios que cambian contigo.",
+    description: "Descubre sofá camas Maderarte en Popayán: piezas versátiles configurables en medida, tapizado y funcionalidad."
   },
   junior: {
     path: "junior",
     label: "Junior",
     title: "Muebles infantiles en Popayán | Maderarte Junior",
-    description: "Maderarte Junior reúne las cunas convertibles y camas cuna modulares de nuestra colección de muebles infantiles."
+    heading: "Muebles infantiles en Popayán para acompañar cada etapa.",
+    description: "Explora cunas convertibles, cama cunas y mobiliario Junior Maderarte en Popayán, con atención personalizada."
   }
 };
 
@@ -59,12 +64,12 @@ const pages = [
     output: "catalogo/index.html",
     url: "/catalogo",
     title: "Catálogo de muebles en Popayán | Maderarte",
-    description: "Salas, comedores, alcobas, sofás cama y muebles infantiles en Popayán. Compara fotos y materiales y consulta la disponibilidad por WhatsApp.",
+    description: "Explora el catálogo Maderarte: salas, comedores, alcobas, sofá camas y línea Junior en Popayán, con asesoría personalizada.",
     image: "/catalogo-maderarte-share-v1.png",
     imageAlt: "Catálogo de muebles y decoración Maderarte Popayán",
     pageType: "CollectionPage",
     breadcrumb: [["Inicio", "/"], ["Catálogo", "/catalogo"]],
-    keepSections: ["colecciones", "catalogo"],
+    keepSections: ["catalogo"],
     bodyRoute: "catalog",
     intro: catalogIntroMarkup()
   },
@@ -74,49 +79,65 @@ const pages = [
     canonical: "/catalogo",
     robots: "noindex, follow",
     title: "Colecciones de muebles | Maderarte Popayán",
-    description: "Explora las colecciones de salas, comedores, alcobas, sofás cama y línea Junior de Maderarte Popayán.",
+    description: "Explora las colecciones de salas, comedores, alcobas, sofá camas y línea Junior de Maderarte Popayán.",
     image: "/catalogo-maderarte-share-v1.png",
     imageAlt: "Colecciones Maderarte Popayán",
     pageType: "CollectionPage",
     breadcrumb: [["Inicio", "/"], ["Catálogo", "/catalogo"]],
-    keepSections: ["colecciones", "catalogo"],
-    bodyRoute: "collections"
+    keepSections: ["catalogo"],
+    bodyRoute: "catalog",
+    intro: catalogIntroMarkup()
   },
   {
     output: "proceso/index.html",
     url: "/proceso",
     title: "Diseño y asesoría de muebles en Popayán | Maderarte",
-    description: "Estudiamos las medidas de tu espacio, combinamos telas y maderas contigo y te presentamos nuestra propuesta de diseño.",
+    description: "Conoce cómo Maderarte acompaña la elección de proporciones, texturas, materiales y acabados para tu hogar en Popayán.",
     image: "/proceso-moodboard.png",
     imageAlt: "Proceso de diseño y selección de materiales Maderarte",
     pageType: "WebPage",
     breadcrumb: [["Inicio", "/"], ["Proceso", "/proceso"]],
     keepSections: ["proceso"],
-    bodyRoute: "content"
+    bodyRoute: "content",
+    routeLead: {
+      kicker: "Asesoría personalizada",
+      heading: "Diseño y asesoría de muebles en Popayán",
+      description: "Te acompañamos a elegir proporciones, telas, maderas y acabados para crear muebles que funcionen en tu espacio."
+    }
   },
   {
     output: "historia/index.html",
     url: "/historia",
-    title: "Historia de Maderarte | Más de 25 años en Popayán",
-    description: "Una madre y líder visionaria abrió la primera vitrina de Maderarte. Dos fotografías cuentan cómo crecimos junto a las familias que confiaron en nosotros.",
+    title: "Historia de Maderarte | Más de 20 años en Popayán",
+    description: "Conoce la evolución de Maderarte: más de 20 años acompañando hogares, dos sedes en Popayán y fabricación propia.",
     image: "/images/history/maderarte-hoy.webp",
-    imageAlt: "Tienda de Maderarte en la actualidad",
+    imageAlt: "Showroom actual de Maderarte en Popayán",
     pageType: "AboutPage",
     breadcrumb: [["Inicio", "/"], ["Historia", "/historia"]],
     keepSections: ["historia"],
-    bodyRoute: "content"
+    bodyRoute: "content",
+    routeLead: {
+      kicker: "Nuestra historia",
+      heading: "Maderarte: más de 20 años amoblando hogares en Popayán",
+      description: "Conoce cómo una pequeña exhibición se convirtió en dos showrooms de muebles y decoración en Popayán."
+    }
   },
   {
     output: "contacto/index.html",
     url: "/contacto",
-    title: "Sedes y horarios en Popayán | Maderarte",
-    description: "Horarios, teléfonos y cómo llegar a la sede principal de Maderarte y a la sede Terraplaza, local 113, en Popayán.",
+    title: "Contacto y showrooms Maderarte Popayán",
+    description: "Visita las sedes Maderarte en Popayán o conversa con un asesor para elegir muebles, medidas, telas y acabados.",
     image: "/Portada.png",
     imageAlt: "Maderarte muebles y decoración en Popayán",
     pageType: "ContactPage",
     breadcrumb: [["Inicio", "/"], ["Contacto", "/contacto"]],
     keepSections: ["contacto"],
-    bodyRoute: "content"
+    bodyRoute: "content",
+    routeLead: {
+      kicker: "Dos sedes en Popayán",
+      heading: "Visita Maderarte en Popayán",
+      description: "Encuentra muebles, decoración y asesoría personalizada en nuestra sede principal y en Terraplaza."
+    }
   },
   {
     output: "inicio/index.html",
@@ -124,7 +145,7 @@ const pages = [
     canonical: "/",
     robots: "noindex, follow",
     title: "Maderarte Popayán | Muebles & decoración",
-    description: "Muebles y decoración en Popayán con más de 25 años de historia. Salas, comedores, alcobas, sofás cama y línea Junior.",
+    description: "Muebles y decoración en Popayán con más de 20 años de experiencia. Salas, comedores, alcobas, sofá camas y línea Junior.",
     image: "/Portada.png",
     imageAlt: "Ambiente de sala diseñado por Maderarte en Popayán",
     pageType: "WebPage",
@@ -168,11 +189,13 @@ function limitDescription(value, maxLength = 165) {
   return `${shortened}.`;
 }
 
-function productSeoDescription(product) {
-  const detail = String(product.descripcion || "").trim();
-  if (detail.length >= 70) return limitDescription(detail);
+function productSeoDescription(product, category) {
+  const detail = String(product.descripcion || `Pieza de ${category?.label || "mobiliario"} configurable`)
+    .replace(/\s+/g, " ")
+    .trim()
+    .replace(/[.!?]+$/, "");
   return limitDescription(
-    `${product.nombre}. ${detail} Consulta las fotos y pide por WhatsApp las medidas y los acabados disponibles.`
+    `${product.nombre}: ${detail}. Conoce sus fotos y solicita asesoría personalizada con Maderarte en Popayán.`
   );
 }
 
@@ -298,7 +321,7 @@ function productSchema(product) {
   const category = categories[normalizeCategory(product.categoria)];
   const url = productPath(product);
   const images = (product.imagenes || []).map(absolute);
-  const description = productSeoDescription(product);
+  const description = productSeoDescription(product, category);
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -341,7 +364,8 @@ function introMarkup(category) {
           <a href="/catalogo/">Catálogo</a><span aria-hidden="true">/</span><span>${category.label}</span>
         </nav>
         <div class="catalog-route-copy">
-          <h1>${category.label}</h1>
+          <h1>${category.heading}</h1>
+          <p>${category.description}</p>
         </div>
       </div>`;
 }
@@ -352,20 +376,22 @@ function catalogIntroMarkup() {
           <a href="/">Inicio</a><span aria-hidden="true">/</span><span>Catálogo</span>
         </nav>
         <div class="catalog-route-copy">
-          <h1>Catálogo de muebles</h1>
-          <p>Toca el corazón de cada mueble para guardar tu selección en Favoritos.</p>
+          <h1>Catálogo de muebles en Popayán</h1>
+          <p>Explora salas, comedores, alcobas, sofá camas y muebles infantiles. Cada pieza se configura contigo en medidas, telas y acabados.</p>
         </div>
       </div>`;
 }
 
 function productIntroMarkup(product, category) {
-  const facts = CatalogOrder.materialEntries(product)
-    .map(([key, value]) => `<li>${htmlText(CatalogOrder.materialLabels[key] || key)}: ${htmlText(value)}</li>`)
+  const materialLabels = { estructura: "Estructura", tela: "Tela", espuma: "Espuma" };
+  const facts = Object.entries(product.materialesData || {})
+    .filter(([, value]) => String(value || "").trim())
+    .map(([key, value]) => `<li>${htmlText(materialLabels[key] || key)}: ${htmlText(value)}</li>`)
     .join("");
   const factsMarkup = facts
     ? `\n            <ul class="seo-product-facts" aria-label="Materiales principales">${facts}</ul>`
     : "";
-  const description = String(product.descripcion || "")
+  const description = String(product.descripcion || `Pieza de ${category.label} configurable`)
     .replace(/\s+/g, " ")
     .trim();
   return `<div id="catalog-route-intro" class="catalog-route-intro seo-product-intro">
@@ -373,19 +399,31 @@ function productIntroMarkup(product, category) {
           <a href="/">Inicio</a><span aria-hidden="true">/</span>
           <a href="/catalogo/">Catálogo</a><span aria-hidden="true">/</span>
           <a href="/catalogo/${category.path}/">${htmlText(category.label)}</a><span aria-hidden="true">/</span>
-          <span>${htmlText(CatalogOrder.displayName(product))}</span>
+          <span>${htmlText(product.nombre)}</span>
         </nav>
         <div class="catalog-route-copy">
-          <h1>${htmlText(CatalogOrder.displayName(product))}</h1>
+          <h1>${htmlText(product.nombre)} en Popayán</h1>
           <div class="seo-product-summary">
-            <p>${htmlText(description)}</p>${factsMarkup}
+            <p>${htmlText(description)} Solicita asesoría para elegir medidas, tapizado y acabados en Maderarte Popayán.</p>${factsMarkup}
           </div>
         </div>
       </div>`;
 }
 
+function routeLeadMarkup(lead) {
+  return `<section class="catalog-route-intro route-page-intro" aria-labelledby="route-page-title">
+      <div class="catalog-route-copy">
+        <div>
+          <span class="section-kicker">${htmlText(lead.kicker)}</span>
+          <h1 id="route-page-title">${htmlText(lead.heading)}</h1>
+        </div>
+        <p>${htmlText(lead.description)}</p>
+      </div>
+    </section>`;
+}
+
 function pruneSections(html, keepSections) {
-  const sectionIds = ["inicio", "proceso", "colecciones", "catalogo", "historia", "garantia", "resenas", "contacto"];
+  const sectionIds = ["inicio", "proceso", "colecciones", "catalogo", "historia", "garantia", "contacto"];
   const keep = new Set(keepSections || []);
   let pruned = html;
   for (const id of sectionIds) {
@@ -429,20 +467,13 @@ async function render(config) {
   if (config.intro) {
     html = html.replace('<div id="catalog-route-intro" class="catalog-route-intro" hidden></div>', config.intro);
   }
+  if (config.routeLead) {
+    html = html.replace("<main>", `<main>\n    ${routeLeadMarkup(config.routeLead)}`);
+  }
   if (config.keepSections) {
     html = pruneSections(html, config.keepSections);
   }
-  // El encabezado de la sección pasa a ser el título principal en su propia página.
-  if (config.bodyRoute === "content") {
-    html = html.replace(/<h2>([^<]+)<\/h2>/, '<h1 class="page-heading">$1</h1>');
-  }
-  if (config.bodyRoute === "collections") {
-    html = html.replace(/<h2>([^<]+)<\/h2>/, '<h1>$1</h1>');
-  }
   const removesHero = config.keepSections && !config.keepSections.includes("inicio");
-  if (removesHero) {
-    html = html.replace(/<link rel="preload" as="image" href="\/Portada[^>]+>\s*/g, "");
-  }
   if (config.bodyRoute || removesHero) {
     html = html.replace(/<body\b([^>]*)>/i, (_, attributes) => {
       const classPattern = /(\s)class\s*=\s*(["'])(.*?)\2/is;
@@ -477,9 +508,7 @@ for (const config of pages) {
 }
 
 for (const [key, category] of Object.entries(categories)) {
-  // La sala multifuncional también se muestra en Sofás cama, con una sola ficha.
-  const items = products.filter((product) => normalizeCategory(product.categoria) === key ||
-    (key === "sofacamas" && String(product.id) === "1780676468332"));
+  const items = products.filter((product) => normalizeCategory(product.categoria) === key);
   const config = {
     output: `catalogo/${category.path}/index.html`,
     url: `/catalogo/${category.path}`,
@@ -512,7 +541,7 @@ for (const entry of await fs.readdir(productRoot, { withFileTypes: true }).catch
 for (const product of products) {
   const category = categories[normalizeCategory(product.categoria)] || categories.salas;
   const url = productPath(product);
-  const description = productSeoDescription(product);
+  const description = productSeoDescription(product, category);
   const config = {
     output: `${url.replace(/^\/+|\/+$/g, "")}/index.html`,
     url,
@@ -561,7 +590,7 @@ await write("sitemap.xml", sitemap);
 
 const llms = `# Maderarte Popayán
 
-Maderarte tiene dos tiendas de muebles y decoración en Popayán, Cauca, Colombia.
+Maderarte es una tienda de muebles y decoración con más de 20 años acompañando hogares en Popayán, Cauca, Colombia.
 
 Sitio oficial: ${baseUrl}/
 Catálogo público: ${baseUrl}/catalogo/
@@ -572,9 +601,9 @@ Contacto y sedes: ${baseUrl}/contacto/
 - Salas, sofás y modulares
 - Comedores, mesas y sillas
 - Alcobas, camas, cabeceros y mesas de noche
-- Sofás cama
+- Sofá camas
 - Línea Junior: cama cunas y cunas convertibles
-- Estudio del espacio, selección de materiales y propuesta de diseño personalizada
+- Asesoría personalizada en medidas, telas, materiales y acabados
 
 ## Presencia local
 

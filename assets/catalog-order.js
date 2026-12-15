@@ -83,5 +83,43 @@
     }
     return errors;
   }
-  return Object.freeze({ categories, junior, fold, categoryKey, compare, sortProducts, groups, label, sublabel, publicProducts, validImage, validate });
+  // Los nombres comerciales originales se conservan en el editor y en las URL.
+  function displayName(product) {
+    return String(product?.nombre || '').trim().replace(/\s+/g, ' ')
+      .replace(/ \(Reclinable\)/, ' reclinable')
+      .replace(/ “L”$/, ' en L')
+      .replace(/^Comedor Nordico$/, 'Comedor Nórdico')
+      .replace(/^Comedor media luna$/, 'Comedor Media Luna')
+      .replace(/^Alcoba buclé$/, 'Alcoba Buclé')
+      .replace(/^Sala luxury$/, 'Sala Luxury');
+  }
+  // Presentación compartida por la ficha y el HTML indexable. No mutar los datos del editor.
+  const materialLabels = Object.freeze({
+    estructura: 'Estructura', madera: 'Madera', tela: 'Tela / Tapizado',
+    espuma: 'Espuma', pintura: 'Pintura / Acabado'
+  });
+  function materialEntries(product) {
+    const data = product?.materialesData || {};
+    const entries = [];
+    for (let [key, raw] of Object.entries(data)) {
+      if (raw && typeof raw === 'object') raw = raw.nombre || raw.label || raw.texto || raw.value;
+      const value = String(raw ?? '').trim()
+        .replace(/\bFlomorado\b/gi, 'Flormorado')
+        .replace(/\bTecla Microfibra\b/gi, 'Microfibra')
+        .replace(/\(Máxima comodidad\)/gi, '')
+        .replace(/\bde alta calidad\b/gi, '')
+        .replace(/^Microfibra\s*-\s*Tela bucl[eé]$/i, 'Microfibra / buclé')
+        .replace(/^Tela bucl[eé]$/i, 'Buclé')
+        .replace(/\s+/g, ' ').trim();
+      if (!value || /^(telas?|high[- ]quality|alta calidad)$/i.test(value)) continue;
+      // En la ficha original de Armonía, el acabado quedó en la casilla de la espuma.
+      if (String(product.id) === '1781644856902' && key === 'espuma' && /^poliuretano mate$/i.test(value)) {
+        if (data.pintura) continue;
+        key = 'pintura';
+      }
+      entries.push([key, value]);
+    }
+    return entries;
+  }
+  return Object.freeze({ categories, junior, displayName, materialEntries, materialLabels, fold, categoryKey, compare, sortProducts, groups, label, sublabel, publicProducts, validImage, validate });
 });

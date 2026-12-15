@@ -1,6 +1,6 @@
 # Maderarte Popayán
 
-Maderarte es una tienda de muebles y decoración con más de 20 años acompañando hogares en Popayán, Cauca, Colombia.
+Maderarte tiene dos tiendas de muebles y decoración en Popayán, Cauca, Colombia.
 
 Sitio oficial: https://maderartepopayan.com/
 Catálogo público: https://maderartepopayan.com/catalogo/
@@ -11,9 +11,9 @@ Contacto y sedes: https://maderartepopayan.com/contacto/
 - Salas, sofás y modulares
 - Comedores, mesas y sillas
 - Alcobas, camas, cabeceros y mesas de noche
-- Sofá camas
+- Sofás cama
 - Línea Junior: cama cunas y cunas convertibles
-- Asesoría personalizada en medidas, telas, materiales y acabados
+- Estudio del espacio, selección de materiales y propuesta de diseño personalizada
 
 ## Presencia local
 

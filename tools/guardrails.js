@@ -299,6 +299,7 @@ async function checkBrowser() {
       broken: [...document.images].filter((img) => img.complete && img.naturalWidth === 0).map((img) => img.currentSrc || img.src),
       scrollWidth: document.documentElement.scrollWidth,
       innerWidth: window.innerWidth,
+      title: document.title,
       intro: document.querySelector(".catalog-route-intro h1")?.textContent || "",
       anchors: document.querySelectorAll('a.product-card[href^="/catalogo/producto/"]').length
     }));
@@ -307,7 +308,8 @@ async function checkBrowser() {
     if (publicMetrics.hasPrices) fail("Navegador movil: el catalogo publico esta mostrando precios");
     if (publicMetrics.broken.length) fail(`Navegador movil: imagenes rotas (${publicMetrics.broken.slice(0, 5).join(", ")})`);
     if (publicMetrics.scrollWidth > publicMetrics.innerWidth + 1) fail(`Navegador movil: hay scroll horizontal (${publicMetrics.scrollWidth}/${publicMetrics.innerWidth})`);
-    if (!/Salas en Popayán/i.test(publicMetrics.intro)) fail("Navegador movil: la pagina de categoria no muestra su contenido local");
+    if (publicMetrics.intro.trim() !== "Salas") fail("Navegador movil: encabezado incorrecto de categoria");
+    if (!/Salas en Popayán/i.test(publicMetrics.title)) fail("Navegador movil: falta la ciudad en el titulo SEO de la categoria");
     if (publicMetrics.anchors < 1) fail("Navegador movil: los productos no tienen enlaces rastreables");
 
     const firstProduct = readJson("data/productos-publicos.json")[0];
